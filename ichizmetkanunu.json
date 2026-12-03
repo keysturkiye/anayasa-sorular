@@ -1,4 +1,1714 @@
 [
+    {
+    "q": "Emirlerin verilmesinde kaideten birbirine bağlı makamlar ve kumandanlar arasında silsile takip edilir. Müstacel ve zaruri hallerde bu sıraya uyulmadan emir veren amirin aşağıdaki yükümlülüklerden hangisini yerine getirmesi gerekir?",
+    "options": [
+      "Atlanmış olan kademelerden sonradan onay almak",
+      "Verdiği emri yazılı olarak yeniden düzenlemek",
+      "Atlanmış olan kademelere en kısa zamanda bilgi vermek",
+      "Atlanan kademeleri disiplin amirine bildirmek"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Silsile atlanarak doğrudan emir alan bir astın, aşağıdakilerden hangisini yapması gerekir?",
+    "options": [
+      "Kendi amirini durumdan haberdar etmesi",
+      "Emri veren amirden yazılı teyit istemesi",
+      "Emri yerine getirmeyip kendi amirinin onayını beklemesi",
+      "Emri yerine getirdikten sonra bir üst makama başvurması"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Alay komutanı, çok acil bir durumda tabur komutanını atlayarak doğrudan bölük komutanına emir vermiştir. Bu olayla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca bölük komutanı tabur komutanına bilgi vermekle yükümlüdür",
+      "Alay komutanı tabur komutanına, bölük komutanı da kendi amirine en kısa zamanda bilgi vermelidir",
+      "Alay komutanı rütbece üst olduğundan kimseye bilgi vermek zorunda değildir",
+      "Zorunlu haller dahi olsa silsile atlanarak emir verilemez"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Bir amirin verdiği emri yerine getirmekte olan ast, daha büyük bir amirden bu emre aykırı ikinci bir emir almıştır. Astın öncelikle yapması gereken aşağıdakilerden hangisidir?",
+    "options": [
+      "Evvelki emri bırakıp ikinci emri uygulamak",
+      "Her iki amirden de yazılı emir istemek",
+      "Evvelki emri veren amirden onay almak",
+      "İkinci emri veren amire evvelki emri bildirmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Ast, ikinci emri veren amire evvelki emri bildirmiş, ancak ikinci amir kendi emrinin yapılmasında ısrar etmiştir. Bu durumda aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      "İki emir de askıya alınarak üst makamın kararı beklenir",
+      "İkinci amirin emri yapılır ve birinci amire malumat verilir",
+      "Rütbece küçük olan amirin emri yapılır",
+      "Evvelki emir yapılır ve ikinci amire malumat verilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Daha büyük amire birinci amirin emrini bildirmeye hal ve zaman müsait değilse ast ne yapar?",
+    "options": [
+      "Vaziyete uygun olan emri kendi mesuliyeti dahilinde yapar ve amirlere bildirir",
+      "İlk verilen emri mutlaka yerine getirir",
+      "Rütbece büyük amirin emrini mesuliyet taşımadan yapar",
+      "Her iki emri de yerine getirmeyip bekler"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Yüzbaşı Kemal, erlere “depoyu boşaltın” emri vermiştir. Emir yerine getirilirken Binbaşı Selim, aksi yönde emir vererek depoyu boşaltmamalarını istemiştir. Erleri idare eden Teğmen Ali, durumu Binbaşı Selim’e söylemiş fakat Binbaşı emrinde ısrar etmiştir. Teğmen Ali’nin hareket tarzı aşağıdakilerden hangisi olmalıdır?",
+    "options": [
+      "Her iki emri de yapmayıp bekleme emri vermelidir",
+      "Yüzbaşının emrini yapmalı ve Binbaşıya malumat vermelidir",
+      "Binbaşının emrini yapmalı ve Yüzbaşıya malumat vermelidir",
+      "Binbaşının emrini yapmalı ve kimseye bilgi vermemelidir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "I. Müstacel ve zaruri hallerde emir silsile atlanarak verilebilir.\nII. Silsilede atlanan kademelere en kısa zamanda bilgi verilir.\nIII. Emri silsile dışında alan ast kendi amirini haberdar eder.\n\nYukarıdakilerden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Fesat ve isyan halinde bulunan bir kıtada intizamı sağlamak, yağmacılığı önlemek ve kaçak askerleri çevirmek bakımından aşağıdakilerden hangisi vazife ile mükelleftir?",
+    "options": [
+      "Yalnızca o kıtanın komutanı",
+      "Yalnızca garnizon komutanı",
+      "Yalnızca kıtanın bağlı olduğu bir üst karargâhın komutanı",
+      "Bu halleri gören her üst"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi, fesat ve isyan halindeki bir kıtada üstlerin işi üzerlerine almakla mükellef olduğu hususlardan biri değildir?",
+    "options": [
+      "Kaçak askerleri çevirmek",
+      "İntizamı temin etmek",
+      "Yağmacılığın önünü almak",
+      "Kıta personelinin tamamını terhis etmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disipline aykırı gördüğü her hale müdahale etmeye ve emir vermeye görevli olan aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca kıta komutanı",
+      "Her üst",
+      "Yalnızca rütbece en kıdemli subay",
+      "Yalnızca disiplin amiri"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Üniformalı Yüzbaşı Kaan, kendi birliği dışında bulunan bir erin disipline aykırı davranışına rastlamıştır. Yüzbaşı Kaan’ın davranışı bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her üst olarak müdahale etmeye ve emir vermeye görevlidir",
+      "Müdahale için erin komutanından yetki almalıdır",
+      "Er kendi birliğinden olmadığı için müdahale edemez",
+      "Yalnızca erin amirine bildirmekle yetinmelidir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Bir askerin resmî ve şahsî işlerinden dolayı müracaatını yapma biçimi aşağıdakilerden hangisidir?",
+    "options": [
+      "Yalnızca yazı ile doğrudan kıta komutanına",
+      "Yalnızca sözle en yakın amirine",
+      "Söz veya yazı ile en yakın amirinden başlayarak silsile yoluyla",
+      "Söz veya yazı ile doğrudan garnizon komutanına"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerlerin müracaatlarının sonucunun müracaat sahibine bildirilmesiyle ilgili süre bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "En geç iki ay içinde bildirilir",
+      "En kısa zamanda bildirilir ve bu süre hiçbir halde bir ayı geçemez",
+      "En geç on beş gün içinde bildirilir",
+      "En kısa zamanda bildirilir ancak süre sınırı yoktur"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi müracaatlar bakımından yasaklanmıştır?",
+    "options": [
+      "Müracaatın en yakın amirden başlatılması",
+      "Şahsî işler için yazılı müracaat edilmesi",
+      "Resmî işler için sözlü müracaat edilmesi",
+      "Birden fazla kişinin toplu olarak söz veya yazı ile müracaat etmesi"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Bir asker, hangi durumda şikayet hakkını kullanabilir?",
+    "options": [
+      "Yalnızca haklarının ihlal edildiğini kesin delille ispatlaması halinde",
+      "Yalnızca hizmete ilişkin haklarının ihlal edilmesi halinde",
+      "Kanun ve nizamların verdiği hak ve salahiyetlerinin haksız olarak ihlal edildiğini veya edildiğini zannetmesi halinde",
+      "Yalnızca ihlalin amiri tarafından kasten yapıldığının anlaşılması halinde"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Şikayetin kime yapılacağı hususunda aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "En yakın amire yapılır; bu amirden şikayet edilecekse bir derece üstteki amire yapılır",
+      "Her halde garnizon komutanına yapılır",
+      "Şikayet edilen amir yine şikayeti alır ve üst makama iletir",
+      "Her halde bölük komutanına yapılır"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Er Mehmet, en yakın amiri olan bölük komutanı Üsteğmen Orhan’ın kendisine kanunen verilen izin hakkını haksız olarak kullandırmadığını düşünmektedir. Er Mehmet’in şikayetini kime yapması gerekir?",
+    "options": [
+      "Yine bölük komutanına",
+      "Doğrudan alay komutanına",
+      "Bölük komutanının bir üstündeki amir olan tabur komutanına",
+      "Doğrudan garnizon komutanına"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Sözle yapılan şikayetlerin tespiti aşağıdakilerden hangisiyle yapılır?",
+    "options": [
+      "Amirin notuyla",
+      "Zabıtla",
+      "Tanık beyanıyla",
+      "Ses kaydıyla"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aynı hadise birden fazla kişinin şikayetine sebep olmuştur. Bu kişilerle ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her biri ayrı ayrı ve yalnız başına şikayet hakkını kullanabilir",
+      "Toplu şikayet yasağı nedeniyle hiçbiri şikayet edemez",
+      "Aralarından seçtikleri temsilci aracılığıyla şikayet edebilirler",
+      "Rütbece en büyük olan adına şikayet edebilir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Şikayeti reddedilen bir askerle ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Şikayet reddedilirse asker ayrıca sorumlu tutulamaz, şikayet sırasında suç işlemiş olsa dahi",
+      "Şikayet sırasında işlenen disiplin tecavüzü, şikayet reddedilmiş olsa bile cezasız kalır",
+      "Şikayetin reddedilmesi halinde asılsız şikayet nedeniyle disiplin cezası verilir",
+      "Şikayetin reddedilmesi nedeniyle ceza verilmez; ancak şikayet ederken işlediği suç veya disiplin tecavüzünden ayrıca sorumlu olur"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Şikayet ve itirazların sonuçlandırılması ve bildirilmesi hususunda aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "En geç iki ay içinde hem şikayet edene hem şikayet olunana bildirilir",
+      "Mümkün olan en kısa zamanda, hiçbir halde bir ayı geçmemek üzere şikayet edene ve lüzum görülürse şikayet olunana bildirilir",
+      "En geç on beş gün içinde yalnız şikayet olunana bildirilir",
+      "Süre sınırı yoktur; yalnız şikayet edene bildirilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Adli tahkikata konu olan şikayet ve itirazlar hakkında hangi hükümler saklıdır?",
+    "options": [
+      "Ceza ve usul kanunlarındaki hükümler",
+      "Yalnızca disiplin mevzuatındaki hükümler",
+      "Medeni kanun hükümleri",
+      "İdare hukuku hükümleri"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Bir şikayet üzerine karar vermeye yetkili amir aşağıdakilerden hangisidir?",
+    "options": [
+      "Şikayet edenin bağlı olduğu garnizon komutanı",
+      "Şikayet edenin en yakın amiri",
+      "Şikayet olunanın bağlı olduğu kıtanın komutanı",
+      "Şikayetin dayandığı vaka hakkında şikayet olunana disiplin cezası vermeye yetkili ilk disiplin amiri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Şikayet üzerine verilen karara karşı itiraz hakkı bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca şikayet eden itiraz edebilir",
+      "Karar kesindir, itiraz yoluna gidilemez",
+      "Şikayet eden de şikayet olunan da mertebeler silsilesi yoluyla daha yüksek amirlere itiraz edebilir",
+      "Yalnızca şikayet olunan itiraz edebilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "I. Şikayet olunan amir şikayetin muhatabı olamaz, bir derece üstteki amire başvurulur.\nII. Şikayet üzerine verilen karara karşı mertebeler silsilesi yoluyla itiraz edilebilir.\nIII. Toplu şikayet yasaktır.\nIV. Şikayetin reddedilmesi halinde şikayetçi her durumda cezalandırılır.\n\nYukarıdakilerden hangileri doğrudur?",
+    "options": [
+      "I, II ve III",
+      "I, II, III ve IV",
+      "II, III ve IV",
+      "I ve IV"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Şikayet ve itirazların sonuçlandırılma süresi ile müracaatların sonuçlandırılma süresi karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?",
+    "options": [
+      "Müracaatlarda iki ay, şikayetlerde bir aydır",
+      "Her ikisinde de süre hiçbir halde bir ayı geçemez",
+      "Müracaatlarda süre sınırı yoktur, şikayetlerde bir aydır",
+      "Müracaatlarda bir ay, şikayetlerde on beş gündür"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplinin muhafazası ve hizmete ilişkin hususlarda tekâmülü teşvik ve temin için başvurulan tedbirler aşağıdakilerden hangisidir?",
+    "options": [
+      "Rütbe terfi ve nakil tedbirleri",
+      "Yoklama ve nöbet tedbirleri",
+      "Mükafat ve ceza tedbirleri",
+      "Eğitim ve denetim tedbirleri"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mükafat ve cezaya ait tedbirler neye göre alınır?",
+    "options": [
+      "Yalnızca kanunlara göre",
+      "Yalnızca talimatlara göre",
+      "Amirin takdirine göre",
+      "Kanun ve nizamlara göre"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi mesai bitiminde vazife mahallinden izinsiz ayrılabilir?",
+    "options": [
+      "Nöbetçi ve vazifesi olmayan bir astsubay",
+      "Nöbetçi subay",
+      "Kendisine ayrıca hususi bir vazife verilmiş bir askerî memur",
+      "Mesai bitmiş olsa bile herhangi bir erbaş"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Vazifenin bulunmasının gerektirdiği yerden izinsiz ayrılma yasağıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca erbaş ve erler izinsiz ayrılamaz",
+      "Yalnızca seferde izinsiz ayrılamaz",
+      "Hiçbir asker gündüz ve gece izinsiz ayrılamaz",
+      "Yalnızca gece izinsiz ayrılamaz"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Subay sınıf okullarında temel eğitimde bulunan subayların günlük çalışma ve okuldan gece izinli ayrılmaları nasıl belirlenir?",
+    "options": [
+      "Eğitim ve öğretim programlarına göre ayrıca düzenlenecek bir yönetmelikle",
+      "Kıta komutanının sözlü emriyle",
+      "Garnizon komutanlığının talimatıyla",
+      "Okul komutanının takdirine göre"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Kıta, karargâh ve kurumlarda günlük çalışma saatleri nasıl tespit edilir?",
+    "options": [
+      "Kıta komutanının günlük sözlü emriyle",
+      "Her yıl yayımlanan bir genelgeyle",
+      "Yıl boyunca sabit kalacak şekilde kanunla",
+      "Mevsim, iklim, ahval ve hizmetin özelliklerine göre bir talimatla"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Kıtalarda umumi mesai ve hizmet zamanı ne zaman başlar ve ne zaman biter?",
+    "options": [
+      "Kalk borusunda başlar, yat borusunda biter",
+      "Kalk borusunda başlar, gece yoklamasından sonra biter",
+      "Gün doğumunda başlar, gün batımında biter",
+      "Sabah yoklamasında başlar, akşam yoklamasında biter"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Karargâh ve kurumlarda günlük vazife müddeti en az kaç saattir?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "4"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerlerin izin işleri hangi mevzuata göre düzenlenir?",
+    "options": [
+      "Yalnızca uluslararası sözleşmelere göre",
+      "Hususi kanunlara ve nizamlara göre",
+      "Komutanın takdirine göre",
+      "Yalnızca yönetmeliklere göre"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmet esnasında üniforma giymek mecburidir. Hususi vazifeler sebebiyle hizmet esnasında sivil elbise giymek aşağıdakilerden hangisine bağlıdır?",
+    "options": [
+      "Garnizon komutanının onayına",
+      "Nöbet defterine kayıt yapılmasına",
+      "Yönetmelikteki istisnalara",
+      "Amirin müsaadesine"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdaki yerlerden hangisine askerler üniforma ile giremez?",
+    "options": [
+      "Sinema",
+      "Kahvehane",
+      "Meyhane",
+      "Lokanta"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Hangi personel vazife dışında sivil elbise giyebilir?",
+    "options": [
+      "Yalnızca izinli personel",
+      "Subay, askerî memur ve astsubaylar",
+      "Erbaş ve erler dahil tüm personel",
+      "Yalnızca subaylar"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmet dışında resmî veya sivil elbise ile zati tabancalarını göze görünmeyecek şekilde aşağıdakilerden hangileri taşıyabilir?",
+    "options": [
+      "Yalnızca subaylar",
+      "Subay, askerî memur ve astsubaylar",
+      "Uzman erbaşlar dahil tüm erbaşlar",
+      "Subay ve astsubaylar"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Üniformanın şekilleri kim tarafından tespit edilir?",
+    "options": [
+      "Milli Savunma Bakanlığınca",
+      "Cumhurbaşkanlığınca",
+      "Kuvvet komutanlıklarınca",
+      "Genelkurmay Başkanlığınca"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Kıyafet kavramı içinde yer alan el, yüz ve saç tuvaletlerine ilişkin aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Sadelik esastır; bıyık bırakılabilir",
+      "Düzenlilik esastır; yüz kılları serbesttir",
+      "Sadelik esastır; favori, biş, sakal ve bıyık bırakılamaz",
+      "Sadelik esastır; yalnızca sakal ve favori bırakılamaz"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kıyafetle ilgili kısıtlamaların hangi hallerde, görevlerde, zamanlarda ve kimler hakkında uygulanmayacağını belirleme yetkisi kime aittir?",
+    "options": [
+      "Garnizon komutanlarına",
+      "Kuvvet komutanlarına",
+      "Milli Savunma Bakanına",
+      "Genelkurmay Başkanına"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı mensuplarının kıyafetine ilişkin hususlar nasıl düzenlenir?",
+    "options": [
+      "Genelkurmay Başkanlığının görüşü alınarak Milli Savunma Bakanlığı ve İçişleri Bakanlığınca müştereken çıkarılacak yönetmelikle",
+      "Jandarma Genel Komutanlığınca çıkarılacak talimatla",
+      "Yalnızca İçişleri Bakanlığınca çıkarılacak yönetmelikle",
+      "Yalnızca Genelkurmay Başkanlığınca çıkarılacak yönetmelikle"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Astsubay Hasan, hiçbir istisna kapsamında olmadığı halde sakal bırakmıştır. Bu davranış bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca sakal yasaktır, bıyık ve favori serbesttir",
+      "Sakal yasağı yalnızca subaylar için geçerlidir",
+      "Kıyafette sadelik kuralına aykırıdır, çünkü sakal bırakılamaz",
+      "Hizmet dışında sakal bırakmak serbesttir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Subay ve astsubaylar bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Barlara üniformalı olarak girebilirler",
+      "Vazife dışında sivil elbise giyebilirler ve zati tabancalarını göze görünmeyecek şekilde taşıyabilirler",
+      "Sivil elbise ile vazife yerine giriş ve çıkış yönetmelikle serbestçe yapılır",
+      "Hizmet esnasında amir izni olmadan sivil elbise giyebilirler"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerî kimlik kartıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca göreve giderken taşınır",
+      "Resmî ve sivil olarak üzerlerinde bulundurulur; istisnalar yönetmelikle belirlenir",
+      "Yalnızca subay ve astsubaylara verilir",
+      "Yalnızca resmî kıyafetle bulundurulur"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Gönderdikleri ve kendilerine gelen posta gönderileri amirlerince denetlenebilecek olan personel aşağıdakilerden hangisidir?",
+    "options": [
+      "Subay ve astsubaylar dahil tüm personel",
+      "Yalnızca erler",
+      "Uzman erbaşlar hariç erbaş ve erler ile askerî öğrenciler",
+      "Uzman erbaşlar dahil tüm erbaş ve erler"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "TSK personelinin temin, atama, yer değiştirme, seferberlik ve özlük hakları gibi işlemlerine ilişkin kişisel veriler nerede muhafaza edilir?",
+    "options": [
+      "Yalnızca kuvvet komutanlıklarının merkez arşivlerinde",
+      "Yalnızca askerlik şubelerinde",
+      "Yalnızca ilgili kıta komutanlığının arşivinde",
+      "Personel bilgi sistemlerinde ve özlük dosyalarında"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. Subaylar\nII. Askerî memurlar\nIII. Astsubaylar\nIV. Uzman erbaşlar\n\nYukarıdakilerden hangileri hizmet dışında zati tabancalarını göze görünmeyecek şekilde taşıyabilir?",
+    "options": [
+      "I ve II",
+      "II, III ve IV",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi Silahlı Kuvvetlerin vazifeleri arasında sayılmamıştır?",
+    "options": [
+      "Ülkenin iç ekonomik politikalarını belirlemek",
+      "TBMM kararıyla yurt dışında verilen görevleri yapmak",
+      "Caydırıcılık sağlayacak şekilde askerî gücün muhafazasını ve güçlendirilmesini sağlamak",
+      "Uluslararası barışın sağlanmasına yardımcı olmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Silahlı Kuvvetlerin yurt dışında görev yapması neye bağlıdır?",
+    "options": [
+      "Genelkurmay Başkanının emrine",
+      "Milli Güvenlik Kurulu tavsiyesine",
+      "Türkiye Büyük Millet Meclisi kararına",
+      "Cumhurbaşkanlığı kararnamesine"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Silahlı Kuvvetlerin Türk vatanını savunma vazifesi hangi kaynaktan gelen tehdit ve tehlikelere karşıdır?",
+    "options": [
+      "Yurt içinden gelecek",
+      "Yalnızca sınır ötesi",
+      "Hem yurt içi hem yurt dışı",
+      "Yurt dışından gelecek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Silahlı Kuvvetler, harp sanatı bakımından hangi vazife ile yükümlüdür?",
+    "options": [
+      "Öğrenmek ve öğretmek",
+      "Geliştirmek ve yapmak",
+      "Öğrenmek ve uygulamak",
+      "Öğretmek ve denetlemek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerin andı içerken hayatını hangi uğurda seve seve feda edeceğine namusu üzerine and içtiği ifade edilir?",
+    "options": [
+      "Vatan, cumhuriyet ve nizam",
+      "Vatan, cumhuriyet ve vazife",
+      "Vatan, millet ve bayrak",
+      "Millet, devlet ve vazife"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "And metnine göre asker, aşağıdakilerden hangisine itaat edeceğine namusu üzerine and içer?",
+    "options": [
+      "Yalnızca kanunlara ve amirlerine",
+      "Kanunlara, yönetmeliklere ve emirlere",
+      "Hizmete, kanunlara, nizamlara ve amirlerine",
+      "Hizmete, talimnamelere ve üstlerine"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Andiçme ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Silahlı Kuvvetlere katılan her asker andiçer",
+      "Yalnızca muvazzaf askerler andiçer",
+      "Yalnızca erbaş ve erler andiçer",
+      "Yalnızca subaylar andiçer"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Sancağın niteliği ve muhafazası bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Silahlı Kuvvetlerin hizmet simgesidir; muhafazası komutanların takdirindedir",
+      "Silahlı Kuvvetlerin şeref timsalidir; zaruret halinde terk edilebilir",
+      "Yalnızca alayların simgesidir; muhafazası alay komutanının görevidir",
+      "Silahlı Kuvvetlerin şeref timsalidir; muhafazası mukaddes vazifesidir"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdaki birliklerden hangisine yönetmeliğe göre sancak verilir?",
+    "options": [
+      "Her tabur",
+      "Kuruluşunda alay teşkilatı bulunmayan her tugay",
+      "Her bölük",
+      "Her bölük komutanlığı"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi her askerin esas vazifeleri arasında sayılmamıştır?",
+    "options": [
+      "Sır saklamak",
+      "Amirlerinin emirlerinin gerekçelerini sorgulamak",
+      "Birbirlerine yardım etmek",
+      "Sıhhatini korumak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Silahlı Kuvvetlerde askerî eğitimle beraber bilhassa neye itina olunur?",
+    "options": [
+      "Ahlak ve maneviyatın yükseltilmesine ve millî duyguların kuvvetlendirilmesine",
+      "Fiziksel gücün ve dayanıklılığın artırılmasına",
+      "Disiplin ve itaatin pekiştirilmesine",
+      "Teknik bilgi ve becerinin geliştirilmesine"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "I. Sır saklamak\nII. Sıhhatini korumak\nIII. Rütbe terfii için çaba göstermek\n\nYukarıdakilerden hangileri her askerin esas vazifelerindendir?",
+    "options": [
+      "Yalnız I",
+      "II ve III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi askerin dikkat ve itina ile sağlanacak en mühim vazifelerinden biri olarak sayılmamıştır?",
+    "options": [
+      "Giydirilmesi",
+      "Sağlığı",
+      "Maaşının zamanında ödenmesi",
+      "Moralinin yüksek tutulması"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Erbaş ve erlere askerliğe ait bilgilerden başka aşağıdakilerden hangisi öğretilir?",
+    "options": [
+      "Yabancı dil ve genel kültür bilgileri",
+      "Meslek eğitimi ve bilgisayar kullanımı",
+      "Hukuk ve tarih bilgileri",
+      "Okuyup yazmak ile yurt ve hayata ait genel kültür bilgileri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Her asker, vazife ve hizmet icabı kendisine tevdi edilen her çeşit Devlet malının hangi bakımlardan sorumludur?",
+    "options": [
+      "Bakım, korunma ve muhafazasından",
+      "Yalnızca muhafazasından",
+      "Kullanımı ve onarımından",
+      "Yalnızca bakımından"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerî aracı kullanmakla görevlendirilen yükümlü er Mehmet, araç kazası yapmış ve araç hasar görmüştür. Mehmet, harp malzemesine zarar vermek suçundan kast veya ağır kusur nedeniyle mahkûm olmamıştır. Mehmet’in sorumluluğu bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca sigorta kapsamı dışında kalan kısmı tazmin eder",
+      "Aracın kullanımı nedeniyle meydana gelen zararı tazminle sorumlu olmaz",
+      "Zararın yarısını tazmin eder",
+      "Zararın tamamını tazmin eder"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerî araç kullanımı nedeniyle meydana gelen zararı tazminle sorumlu olmama hükmünden aşağıdakilerden hangisi yararlanır?",
+    "options": [
+      "Tüm uzman erbaşlar",
+      "Askerî araçları kullanan tüm subaylar",
+      "Askerî araçları kullanmakla görevlendirilen yükümlü erbaş ve erler",
+      "Tüm astsubaylar"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi Silahlı Kuvvetler mensuplarına yasaklanan hususlardan biri değildir?",
+    "options": [
+      "Siyasi maksatla beyanat vermek",
+      "Siyasi gösteri ve toplantıya karışmak",
+      "Siyasi partiye girmek",
+      "Milli Savunma Bakanlığınca adları yayınlanan siyasi olmayan cemiyetlerin faal olmayan üyeliklerine girmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Milli Savunma Bakanlığınca adları yayınlanan siyasi olmayan cemiyetlerin ve spor kulüplerinin faal olmayan üyeliklerine giren Silahlı Kuvvetler mensubu ne yapmak zorundadır?",
+    "options": [
+      "Durumunu en kısa zamanda Genelkurmay Başkanlığına bildirmek",
+      "Durumunu bir ay içinde kuvvet komutanlığına bildirmek",
+      "Durumunu en kısa zamanda Milli Savunma Bakanlığına bildirmek",
+      "Durumunu on beş gün içinde kıta komutanlığına bildirmek"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Silahlı Kuvvetler mensuplarının kanunla kurulan meslek kuruluşlarına (örneğin barolara) ilişkin durumu aşağıdakilerden hangisidir?",
+    "options": [
+      "Üye olamazlar ve organlarında görev alamazlar",
+      "Üye olabilirler ancak organlarında görev alamazlar",
+      "Yalnızca subaylar üye olabilir",
+      "Kurum amirinin izniyle üye olabilirler"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hekim olan bir subay, mesleğini icra edebilmek için tabip odasına üye olmak zorunda mıdır?",
+    "options": [
+      "Hayır; ancak kurum amirinin izni gerekir",
+      "Hayır; üyeliği zorunlu kılan kanun hükümleri Silahlı Kuvvetler mensupları hakkında uygulanmaz",
+      "Evet; mesleğini icra için zorunludur",
+      "Evet; ancak organlarında görev alamaz"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerlik yükümlülüğünü yerine getirmekte olan yedek subay avukat Ali’nin baro üyeliği ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Üyeliği sona erer ve aidat ödeme yükümlülüğü kalkar",
+      "Üyeliği askıda kalır ve aidat ödeme yükümlülüğü kalkar",
+      "Üyeliği devam eder ancak mesleki hakları askıya alınır",
+      "Üyeliği askerlik hizmeti süresince askıda kalır; aidat ödeme ve diğer mesleki yükümlülükleri ile hakları ortadan kalkmaz"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Amatör askerî spor kulüplerinin kurulması için kimin müsaadesi gerekir?",
+    "options": [
+      "Kuvvet komutanlıklarının",
+      "Milli Savunma Bakanlığının",
+      "Gençlik ve Spor Bakanlığının",
+      "Genelkurmay Başkanlığının"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Silahlı Kuvvetler mensupları amatör askerî spor kulüplerini nerede kurabilir?",
+    "options": [
+      "Kendi kıta, karargâh ve kurumları içinde",
+      "Yalnızca kışla dışında",
+      "Garnizon sınırları içinde",
+      "İl sınırları içinde"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Harp ve vazife malulleri ile gaziler tarafından rehabilitasyon amacıyla kurulan spor kulüplerinin TSK spor tesislerinden istifadesine kim izin verebilir?",
+    "options": [
+      "Gençlik ve Spor Bakanlığı",
+      "Genelkurmay Başkanlığı",
+      "Garnizon komutanlığı",
+      "Milli Savunma Bakanlığı"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. Siyasi partiye girmek\nII. Siyasi gösteriye karışmak\nIII. Siyasi olmayan cemiyetin faal olmayan üyeliğine girmek\nIV. Siyasi maksatla beyanat vermek\n\nYukarıdakilerden hangileri Silahlı Kuvvetler mensuplarına yasaklanmıştır?",
+    "options": [
+      "I, II ve III",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, III ve IV"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "I. Meslek kuruluşlarına üye olamazlar.\nII. Meslek kuruluşlarının organlarında görev alamazlar.\nIII. Mesleklerini hiçbir şekilde icra edemezler.\n\nSilahlı Kuvvetler mensuplarının kanunla kurulan meslek kuruluşlarına ilişkin yukarıdaki ifadelerden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerlerin birbirini selamlamasına ilişkin aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca üniformalı iken selamlamaya mecburdurlar; tatbik tarzı yönetmelikte gösterilir",
+      "Yalnızca hizmet esnasında selamlamaya mecburdurlar; tatbik tarzı kanunda gösterilir",
+      "Her zaman ve her yerde selamlamaya mecburdurlar; tatbik tarzı talimatnamede gösterilir",
+      "Yalnızca garnizon sınırları içinde selamlamaya mecburdurlar; tatbik tarzı talimatta gösterilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi garnizon olarak tanımlanır?",
+    "options": [
+      "Askerin barındırıldığı ve hizmet gördüğü bina ve araziler",
+      "Askerin açıkta çadır ve barakalarda yerleştirildiği saha",
+      "İçinde ve civarında yerleşmiş kıta, karargâh veya askerî kurum bulunan meskûn yerler",
+      "Askerin geçici bir süre için meskûn yerlerde yerleştirilmesi"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Garnizonların hudutları nasıl tespit edilir?",
+    "options": [
+      "Talimatnamede belirtilecek esaslar dahilinde",
+      "Yönetmelikle",
+      "Genelkurmay genelgesiyle",
+      "Kanunla"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Garnizon komutanlığı görevinin hangi kıta komutanı veya kurum amiri tarafından yapılacağını düzenleme yetkisi kime aittir?",
+    "options": [
+      "Kuvvet komutanlıklarına",
+      "Milli Savunma Bakanlığına",
+      "Genelkurmay Başkanlığına",
+      "İçişleri Bakanlığına"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Garnizon komutanlığı görevinin yürütülmesi maksadıyla garnizonda bulunan kıta, karargâh ve kurumların dışında kadro ve teşkiller oluşturma yetkisi kime aittir?",
+    "options": [
+      "Genelkurmay Başkanlığına",
+      "Garnizon komutanlığına",
+      "Kuvvet komutanlıklarına",
+      "Milli Savunma Bakanlığına"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Garnizon komutanının garnizona dahil kıta ve askerî kurumlar bakımından sıfatı aşağıdakilerden hangisidir?",
+    "options": [
+      "Disiplin amiri",
+      "Sevk ve idare amiri",
+      "Eğitim amiri",
+      "İkmal amiri"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Cumhurbaşkanı ile Devlet büyüklerinin garnizona gelişlerinde alınacak güvenlik önlemleri aşağıdakilerden hangisinde gösterilir?",
+    "options": [
+      "Cumhurbaşkanlığı kararnamesinde",
+      "Genelkurmay Başkanlığı ve İçişleri Bakanlığınca hazırlanacak talimatnamede",
+      "Milli Savunma ve İçişleri Bakanlarınca müştereken hazırlanacak yönetmelikte",
+      "Yalnızca Milli Savunma Bakanlığınca çıkarılacak yönetmelikte"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Koruma hizmeti ile görevlendirilen asker kişiler hangi sıfat ve yetkilere sahiptir?",
+    "options": [
+      "Kolluk ve zabıta",
+      "Karakol, karakol nöbetçisi ve devriye",
+      "Muhafız ve nöbetçi",
+      "Zabıta ve devriye"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Koruma görevlilerinin, korudukları kişiye karşı silahlı bir saldırıya teşebbüs edilmesi halinde yetkisi aşağıdakilerden hangisidir?",
+    "options": [
+      "Önce havaya ihtar ateşi açarlar",
+      "Yalnızca saldırganı silahsızlandırmaya çalışabilirler",
+      "Önce sözle ihtarda bulunurlar",
+      "Doğruca ve duraksamadan hedefe ateş edebilirler"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Garnizon komutanları, hangi tür garnizonlarda garnizon komutanlığını rütbece kendisinden sonra gelen kıta komutanına devredebilir?",
+    "options": [
+      "Tugay ve eşidi birliklerin bulunduğu garnizonlarda",
+      "Yalnızca ordu merkezlerinin bulunduğu garnizonlarda",
+      "Tümen ve eşidi askerî kurumlar ile daha büyük kıta ve kurumların bulunduğu büyük garnizonlarda",
+      "Bütün garnizonlarda"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Garnizon komutanları, garnizona ait her türlü hususta mıntıkalarında bulundukları hangi komutanlıklara bağlıdır?",
+    "options": [
+      "Tümen, kolordu ve ordu (deniz ve havada eşidi) komutanlıklarına",
+      "Kuvvet komutanlıklarına",
+      "Yalnızca Genelkurmay Başkanlığına",
+      "Tugay ve tümen komutanlıklarına"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Olağan düzenin dışında kalan veya istisnai hâllerde garnizon komutanlığı görevinin kimce yapılacağını düzenleme yetkisi kime aittir?",
+    "options": [
+      "Genelkurmay Başkanlığınca",
+      "Kuvvet komutanlıklarınca",
+      "Garnizon komutanlarınca",
+      "Milli Savunma Bakanlığınca"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. Garnizon komutanı, garnizona dahil bütün kıta ve askerî kurumların disiplin amiridir.\nII. Büyük garnizonlarda garnizon komutanlığı rütbece sonra gelen kıta komutanına devredilebilir.\nIII. Garnizon komutanları, garnizona ait her türlü hususta mıntıkalarındaki tümen, kolordu ve ordu komutanlıklarına bağlıdır.\n\nYukarıdakilerden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdaki tanım–kavram eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+      "Garnizon – İçinde ve civarında kıta, karargâh veya askerî kurum bulunan meskûn yer",
+      "Kışla – Askerin hazar ve seferde muvakkat bir zaman için meskûn yerlerde yerleşmesi",
+      "Ordugâh – Askerin muvakkat bir zaman için açıkta çadır, baraka ve zeminliklerde yerleştirildiği saha",
+      "Konak – Askerin hazar ve seferde muvakkat bir zaman için meskûn yerlerde yerleşmesi"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi kışla olarak mütalaa edilir?",
+    "options": [
+      "Garnizon sınırları içindeki sivil binalar",
+      "Askerlerin açıkta çadırlarda yerleştirildiği saha",
+      "Hazar ve seferde meskûn yerlerde geçici yerleşen birlikler",
+      "Deniz Kuvvetleri (Sahil Güvenlik dahil) teşkilâtında bulunan gemiler gibi askerî tesisler"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. Askerin barındırıldığı ve hizmet gördüğü tek bina\nII. Toplu halde bulunan muhtelif binalar ile müştemilat ve araziler\nIII. Karargâh ve askerî kurumlar gibi askerî tesisler\nIV. Hazar ve seferde meskûn yerlerde geçici yerleşme\n\nYukarıdakilerden hangileri kışla kapsamında değerlendirilir?",
+    "options": [
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II ve III",
+      "I, III ve IV"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Müstakil olarak bir kışlada bulunan bir kıtanın komutanı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Aynı zamanda bu kışlanın komutanıdır",
+      "Kışla komutanlığı daima en kıdemli astsubaya aittir",
+      "Garnizon komutanı tarafından atanacak ayrı bir komutan bulunur",
+      "Kışla komutanlığı yalnız kışla subayına aittir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Muhtelif birlik ve kurumların bir arada bulunduğu kışlada kışla komutanlığı kime aittir?",
+    "options": [
+      "Rütbece en küçük kıta komutanına",
+      "Garnizon komutanının görevlendireceği kişiye",
+      "En büyük rütbeli komutan veya amire",
+      "En eski kıdemli birliğin komutanına"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kışla binaları ve teşhizatının daima iyi bir halde bulunmasını temin etmekle görevli subay veya astsubaya ne ad verilir?",
+    "options": [
+      "Garnizon subayı",
+      "Kışla subayı",
+      "Kışla komutanı",
+      "Nöbetçi subay"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kışla subayı görevinin kimin tarafından yapılacağı kadrolarda ve talimatlarda gösterilmemişse bu görev kim tarafından kime verilir?",
+    "options": [
+      "Garnizon komutanı tarafından kışladaki bir subaya",
+      "Kışla komutanı tarafından emrindeki subay veya astsubaylardan birine",
+      "Bir üst komutan tarafından kışladaki bir erbaşa",
+      "Kışla subayı kendiliğinden belirlenir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hangi komutanlar kışla komutanlığı görevini rütbece kendisinden sonra gelen birine devredebilir?",
+    "options": [
+      "Yalnızca kolordu ve ordu komutanları",
+      "Tugay ve daha yukarı kıta komutanları",
+      "Tümen (dâhil) ve daha yukarı kıta komutanları ile eşidi kurum amirleri",
+      "Alay ve daha yukarı kıta komutanları"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kıta, karargâh ve kurumlarda yapılan yoklamalarla ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Biri sabah, diğeri akşam, üçüncüsü gece olmak üzere günde üç defa yapılır",
+      "Yalnızca günde bir defa sabah yapılır",
+      "Biri sabah, diğeri akşam olmak üzere günde iki defa yapılır",
+      "Sabah, öğle, akşam ve gece olmak üzere günde dört defa yapılır"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdakilerden hangisi yoklamanın amaçları arasında yer almaz?",
+    "options": [
+      "Malzeme ve eşyada bir vukuat olup olmadığını öğrenmek",
+      "İnsan ve hayvan mevcutlarını anlamak",
+      "Silahta bir vukuat olup olmadığını öğrenmek",
+      "Personelin performansını değerlendirmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yoklamaların şekli ve yapılış tarzı nerede gösterilir?",
+    "options": [
+      "Yönetmelikte",
+      "Talimatnamede",
+      "Genelgede",
+      "Kanunda"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Muayyen yoklamalardan başka, kati bir lüzum görülürse yoklama kimin vereceği emir üzerine yapılabilir?",
+    "options": [
+      "Nöbetçi subayın",
+      "Kıta komutanının",
+      "Garnizon komutanının",
+      "Kışla komutanının"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Askerî mahallerde önleme araması, gecikmesinde sakınca bulunan hâllerde kimin yazılı emri üzerine yapılabilir?",
+    "options": [
+      "Askerî birlik komutanının veya askerî kurum amirinin ya da hukuk hizmetleri başkanı veya birim amirinin",
+      "Yalnızca askerî savcının",
+      "Askerî savcı veya askerî mahkeme başkanının",
+      "Yalnızca garnizon komutanının"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Önleme aramasının kapsamında aşağıdakilerden hangisi yer alır?",
+    "options": [
+      "Kişilerin üstü, konutu ve eklentileri",
+      "Kişilerin üstü ve konutu",
+      "Kişilerin üstü, araçları, özel kâğıtları ve eşyası",
+      "Yalnızca araçlar ve eşya"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Önleme araması aşağıdakilerden hangisinde yapılamaz?",
+    "options": [
+      "Konutta, yerleşim yerinde ve eklentilerinde",
+      "Askerî kurum depolarında",
+      "Kışla koğuşlarında",
+      "Askerî araçlarda"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Alay komutanı, kışladaki bir erin dolabında suç delili bulunduğu yönündeki ihbar üzerine, gecikmesinde sakınca bulunduğundan arama için yazılı emir vermiştir. Bu arama bakımından aşağıdakilerden hangisi şartlar arasında yer almaz?",
+    "options": [
+      "Emirde aramanın sebebi, konusu ve kapsamının belirtilmesi",
+      "Arama sonucunun emri veren makama tutanakla bildirilmesi",
+      "Emirde yapılacağı yer, zaman ve geçerli olacağı sürenin belirtilmesi",
+      "Aramanın askerî savcı huzurunda yapılması"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Önleme araması sonucunda ele geçen suç delilleri hakkında aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      "Komutanın kararıyla sahibine iade edilir",
+      "Koruma altına alınarak Ceza Muhakemesi Kanunu hükümlerine göre gerekli işlemler yapılır",
+      "Askerî Ceza Kanunu hükümlerine göre doğrudan imha edilir",
+      "Arşivlenmek üzere kuvvet komutanlığına gönderilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Arama sonucu kime nasıl bildirilir?",
+    "options": [
+      "Genelkurmay Başkanlığına bir raporla",
+      "Garnizon komutanlığına sözlü olarak",
+      "Arama kararı veya emri veren merci ya da makama bir tutanakla",
+      "Yalnızca aranan kişiye yazılı olarak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî mahallere girmek veya çıkmak isteyenler, asker kişiler dahil, nereden geçmek zorundadır?",
+    "options": [
+      "Kimlik kontrol noktasından",
+      "Güvenlik turnikesinden",
+      "Nöbetçi kulübesinden",
+      "Duyarlı kapıdan"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Teknik cihazların ikazının sürmesi halinde askerî mahalle girmek isteyen kişi için aşağıdakilerden hangisi geçerlidir?",
+    "options": [
+      "Amirinin izniyle kontrolsüz girebilir",
+      "Ancak elle kontrolü kabul ettiği takdirde askerî mahalle girebilir",
+      "Kimlik kartını göstererek girebilir",
+      "Üst rütbeli ise kontrolsüz girebilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Şüphe halinde veya teknik cihazların bulunmadığı yerlerde askerî mahallere girişte yapılacak kontrol için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca hâkim kararıyla yapılabilir",
+      "Yalnızca komutanın yazılı emriyle yapılabilir",
+      "Herhangi bir emir veya karar olmasına bakılmaksızın elle yapılabilir",
+      "Yalnızca savcılık talebiyle yapılabilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Türk Silahlı Kuvvetlerinde sağlık hizmetinin yerine getirilmesinden kimler sorumludur?",
+    "options": [
+      "Kıta komutanları, karargâh veya askerî kurum amirleri ile bunların tabipleri",
+      "Yalnızca kıta ve kurum tabipleri",
+      "Garnizon komutanları ile Sağlık Bakanlığı",
+      "Yalnızca Sağlık Bakanlığı"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "TSK sağlık teşkillerindeki sağlık hizmetleri hangi standartlara göre yürütülür?",
+    "options": [
+      "NATO sağlık standartlarına göre",
+      "Genelkurmay Başkanlığınca belirlenen standartlara göre",
+      "Harekât ihtiyaçları hariç, ulusal sağlık mevzuatında yer alan hizmet standartlarına göre",
+      "Askerî sağlık talimatnamelerindeki standartlara göre"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Türk Silahlı Kuvvetleri sağlık işlerinde esas olan nedir?",
+    "options": [
+      "Askerlerin fizik ve moral durumlarının takibi ile koruyucu ve askerî sağlık hizmetlerinin yürütülmesi",
+      "Yalnızca sivil sağlık kuruluşlarına sevk edilmesi",
+      "Yalnızca askerlerin fizik durumlarının takibi",
+      "Yalnızca hastalıkların tedavi edilmesi"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdakilerden hangisi koruyucu sağlık hizmetleri değil, askerî sağlık hizmetleri kapsamındadır?",
+    "options": [
+      "Tütün ve madde kullanımının önlenmesi",
+      "Bağışıklama",
+      "İş sağlığı ve güvenliği",
+      "Tahliye ve tedavi"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi askerî sağlık hizmetleri kapsamında sayılmamıştır?",
+    "options": [
+      "Göreve uyarlık ve elverişlilik kontrolleri",
+      "Okul sağlığı",
+      "Sağlık lojistiği",
+      "Sağlık raporu kontrolü"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "I. Bağışıklama\nII. Tedavi\nIII. İş sağlığı ve güvenliği\nIV. Tahliye\n\nYukarıdakilerden hangileri koruyucu sağlık hizmetleri kapsamındadır?",
+    "options": [
+      "I ve II",
+      "II ve IV",
+      "I ve III",
+      "III ve IV"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi, sağlık açısından göreve uyarlık ve elverişlilik ile periyodik veya zorunlu kontrollere tabi tutulabilecek kişiler arasında sayılmamıştır?",
+    "options": [
+      "Erbaş ve erlerin adayları",
+      "Askerî öğrenciler",
+      "Sivil personel",
+      "Emekli personel"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Kadroda gösterilen tabip mevcut değilse aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      "Garnizon komutanı, sivil bir tabibi kadroya atar",
+      "Aynı yerdeki diğer kıta, karargâh veya askerî kurumlarda görevli bir tabip ya da Sağlık Bakanlığınca görevlendirilecek yeterli sayıda tabip görevlendirilir",
+      "Sağlık hizmeti verilmez, hastalar sivil hastaneye sevk edilir",
+      "Kıta komutanı, kadro dışı bir erbaşı tabip olarak görevlendirir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Tabip görevlendirilmesinin mümkün olmadığı hâllerde sağlık hizmetleri nasıl yürütülür?",
+    "options": [
+      "En yakın resmî sağlık hizmet sunucusundan ya da Sosyal Güvenlik Kurumu ile sözleşmeli sağlık hizmet sunucularından istifade edilerek",
+      "Yalnızca askerî hastanelerden istifade edilerek",
+      "Hizmet geçici olarak durdurulur",
+      "Yalnızca özel sağlık kuruluşlarından hizmet satın alınarak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdakilerden hangisi hastalığını amirlerine bildirmekle yükümlü olan personel kategorisinde yer almaz?",
+    "options": [
+      "Sivil personel",
+      "Uzman jandarmalar",
+      "Emekli subaylar",
+      "Uzman erbaşlar"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisi hastalığını amirine “derhâl” haber vermekle yükümlüdür?",
+    "options": [
+      "Hastalanan astsubay",
+      "Hastalanan er",
+      "Hastalanan sivil personel",
+      "Hastalanan subay"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Subay, astsubay, uzman erbaş ve sivil personelin hastalıklarını amirlerine bildirmesi üzerine amirlerin yapması gereken işlem aşağıdakilerden hangisidir?",
+    "options": [
+      "Bunları öncelikle kendi kıta, karargâh ve askerî kurumlarının tabiplerine göndermek",
+      "Bunları doğrudan üst basamak sağlık kuruluşuna göndermek",
+      "Bunları izinli sayarak sivil hastaneye yönlendirmek",
+      "Bunları garnizon komutanlığının sağlık birimine yönlendirmek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Üst basamak sağlık hizmet sunucularına sevk işlemleri ile buralardaki muayene ve tedaviler hangi kanun esaslarına göre yürütülür?",
+    "options": [
+      "1111 sayılı Askerlik Kanunu",
+      "3225 sayılı Askerî Ceza Kanunu",
+      "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+      "211 sayılı İç Hizmet Kanunu"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Hastalanan bir er, hastalığı nedeniyle hangi sıraya göre sağlık hizmetinden yararlandırılır?",
+    "options": [
+      "Her zaman bölük komutanının belirleyeceği tabibe gösterilir",
+      "Her zaman doğrudan hastaneye sevk edilir",
+      "Vizite zamanında nöbetçi tabibe; mesai saati haricinde kıta tabibine gösterilir",
+      "Vizite zamanında kıta, karargâh veya askerî kurum tabibine; mesai saati haricinde nöbetçi tabibe gösterilir"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hastalar acil hâllerde nasıl işlem görür?",
+    "options": [
+      "Yalnızca askerî hastaneye gönderilir",
+      "Önce kıta tabibine gösterilir, ardından sevk edilir",
+      "Garnizon komutanının izniyle sivil hastaneye gönderilir",
+      "Doğrudan en yakın askerî veya sivil sağlık teşkiline gönderilir ya da ulusal acil sağlık sisteminden yararlandırılır"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hastalanmış olmakla birlikte bu durumu bildirmediği tespit edilenleri muayene ve tedaviye göndermeye kim yetkilidir?",
+    "options": [
+      "Yalnızca kıta tabipleri",
+      "Amirler",
+      "Yalnızca garnizon komutanları",
+      "Yalnızca nöbetçi subaylar"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerlik hizmetini yaparken hayati önemi haiz hastalığı resmî sağlık kurulu raporuyla tespit edilen ve genel sağlık sigortası dışında başlanmış tedavisi devam ederken terhis edilen bir erin, terhis sonrası genel sağlık sigortasından hemen yararlanması mümkün değildir. Bu erin tedavisine hangi süreyi aşmamak kaydıyla devam olunur?",
+    "options": [
+      "Altı ay",
+      "Bir yıl",
+      "Üç ay",
+      "Bir ay"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Terhis sonrası tedavisine devam olunanların tedavi süreleri, genel sağlık sigortası hükümlerine uygun olarak tedavilerinin yapılması kaydıyla en fazla ne kadar uzatılabilir?",
+    "options": [
+      "Bir yıla kadar",
+      "İki yıla kadar",
+      "Altı aya kadar",
+      "Üç aya kadar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Terhis sonrası tedavisine devam olunacakların bu süre içindeki tedavi giderleri, yol ücretleri ve gündelikleri nereden karşılanır?",
+    "options": [
+      "İlgisine göre Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden",
+      "Sosyal Güvenlik Kurumu bütçesinden",
+      "Hasta tarafından ödenir, sonradan geri alınır",
+      "Sağlık Bakanlığı bütçesinden"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Terhis sonrası tedavisine devam olunacakların Sağlık Bakanlığı veya üniversite hastanelerine sevkleri kim tarafından sağlanır?",
+    "options": [
+      "Sosyal Güvenlik Kurumu il müdürlükleri",
+      "Eski birliklerinin komutanlıkları",
+      "Yerleşim yerlerindeki veya yerleşim yerlerine en yakın askerlik şubeleri",
+      "Garnizon komutanlıkları"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Terhis sonrası tedavi için sevk edilenlerin yol ücretinin ödenmesinde ve gündeliğin belirlenmesinde ne esas alınır?",
+    "options": [
+      "Şehirlerarası karayolu toplu taşım vasıtası ücreti; en yüksek dereceli devlet memuru gündeliği",
+      "Şehirlerarası demiryolu bilet ücreti; en yüksek dereceli devlet memuru gündeliği",
+      "Hava yolu bilet ücreti; en düşük dereceli devlet memuru gündeliği",
+      "Şehirlerarası karayolu toplu taşım vasıtası ücreti; en düşük dereceli devlet memuru gündeliği"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Terhis sonrası tedavi için sevk edilenlerin yol ücreti ve gündelikleri kim tarafından ve nasıl ödenir?",
+    "options": [
+      "Sosyal Güvenlik Kurumu tarafından geri ödemeli olarak",
+      "Sevk eden askerlik şubesi tarafından peşin veya avans olarak",
+      "Eski birliği tarafından aylık olarak",
+      "Sevk edilen hastane tarafından sonradan"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Görevli oldukları kıta, karargâh veya kurumun bulunduğu yerden başka yerde hastalanan personel hastalığını kime bildirir?",
+    "options": [
+      "Yalnızca garnizon komutanlığına",
+      "Kendi kıtasındaki kışla komutanına",
+      "Bulunduğu mahaldeki en yakın kıta komutanlığına ya da karargâh veya askerî kurumun amirliğine",
+      "Genelkurmay Başkanlığına"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "İzindeyken hastalanan hangi personel, görevli olduğu yerden başka yerde hastalananlara ilişkin esaslara tabi olmadan tercihine göre askerî veya sivil sağlık hizmet sunucularına müracaat edebilir?",
+    "options": [
+      "Uzman erbaşlar hariç erbaş ve erler ile öğrenciler",
+      "Erbaş ve erler",
+      "Askerî öğrenciler",
+      "Subay, astsubay, uzman jandarma, uzman erbaşlar ile sivil personel"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Kıta, karargâh veya askerî kurumun bulunmadığı yerlerde hastalananlar nereye müracaat eder?",
+    "options": [
+      "Bulundukları yerdeki sivil sağlık hizmet sunucularına",
+      "Askerlik şubesine",
+      "En yakın garnizon komutanlığına",
+      "Yalnızca en yakın askerî hastaneye"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Acil vakalarda hasta nereye müracaat eder ve durumunu kime bildirir?",
+    "options": [
+      "Kıta tabibine müracaat eder; durumunu derhal kıta komutanına bildirir",
+      "En yakın askerî veya sivil sağlık hizmet sunucusuna müracaat eder; durumunu mümkün olan en kısa sürede amirine bildirir",
+      "En yakın askerî sağlık kuruluşuna müracaat eder; durumunu garnizon komutanlığına bildirir",
+      "Önce amirinden izin alarak en yakın askerî hastaneye müracaat eder"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Muayene ve tedavi masrafları ile tedavilerine bağlı nakil ve sevk giderleri Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden karşılanacak olan personel aşağıdakilerden hangisidir?",
+    "options": [
+      "Tüm askerî personel",
+      "Yalnızca harekâtta yaralananlar",
+      "Genel sağlık sigortalısı sayılmayanlar ile bakmakla yükümlü olunan kişi sıfatıyla genel sağlık sigortasından yararlanması mümkün olmayanlar",
+      "Yalnızca subay ve astsubaylar"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Üs bölgesinde görevli bir birlikte, reçete edilen ilaçların eczaneden temin edilerek hastaya ulaştırılması güç olduğu ve sevklerin emniyetli şekilde yapılamadığı bir durumda, birlik envanterindeki ilaç ve tıbbi sarf malzemesi personelin tedavisinde kullanılırsa personelden ne alınır?",
+    "options": [
+      "Herhangi bir ücret veya katılım payı alınmaz",
+      "İlaç bedelinin %20’si alınır",
+      "Yalnızca katılım payı alınır",
+      "İlaç bedeli maaşından kesilir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Birlik envanterindeki ilaç ve tıbbi sarf malzemesinin personelin tedavisinde kullanılmasına ilişkin usul ve esaslar kim tarafından belirlenir?",
+    "options": [
+      "Sağlık Bakanlığınca",
+      "Genelkurmay Başkanlığınca",
+      "Kuvvet komutanlıklarınca",
+      "Milli Savunma Bakanlığınca"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Subay, astsubay, uzman jandarma, sivil personel, askerî öğrenciler ile erbaş ve erlerin vefatı hâlinde cenaze giderleri ve cenazenin talep edilen yere nakli nereden karşılanır?",
+    "options": [
+      "Sosyal Güvenlik Kurumu bütçesinden",
+      "İlgisine göre Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden",
+      "Genelkurmay Başkanlığı bütçesinden",
+      "Önce ailesi tarafından ödenir, sonra geri alınır"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Yurt dışında bulunanların hangi yakınlarının ölümü hâlinde cenazelerini yurda getirmek için yapılması zorunlu olan giderler ödenir?",
+    "options": [
+      "Yalnızca eş ve çocukları",
+      "Eş, üst soy, alt soy, erkek ve kız kardeşleri, evlat edinen ve evlatlık ile üvey çocukları",
+      "Eş, çocukları ve tüm akrabaları",
+      "Eş, çocukları ve kayınpederi"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "I. Eş\nII. Üst soy\nIII. Kayınpeder\nIV. Üvey çocuk\n\nYukarıdakilerden hangilerinin yurt dışında ölümü halinde cenazeyi yurda getirmek için yapılması zorunlu giderler ödenir?",
+    "options": [
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II ve IV",
+      "I, III ve IV"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerlik hizmetini yapmakta iken vefat eden erbaş ve erlerin mezar yapım giderleri için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Aile tarafından karşılanır",
+      "Cenaze giderine dahil olup ayrıca ödenmez",
+      "Cenaze giderine ilişkin hükümlere göre ayrıca ödenir",
+      "Belediyelerce karşılanır"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî veya sivil sağlık hizmet sunucuları tarafından düzenlenen sağlık raporları neticesinde yapılacak işlemler nasıl belirlenir?",
+    "options": [
+      "Yönetmelikle",
+      "Genelgeyle",
+      "Kanunla",
+      "Talimatnameyle"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerî veya sivil sağlık hizmet sunucuları tarafından düzenlenen raporlar ve diğer sağlık kayıtları nerede muhafaza edilir?",
+    "options": [
+      "Yalnızca birlik komutanlıklarında",
+      "Yalnızca kıta tabiplerinde",
+      "Yalnızca askerî hastane arşivlerinde",
+      "Personel ve sağlık bilgi sistemleri ile özlük dosyalarında"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yurt içinde tedavileri mümkün olmadığı tespit edilen personelin yurt dışına gönderilmesinde kullanılan raporun düzenlenmesi ve onayı bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Askerî hastane başhekimlikleri düzenler; rapor Dışişleri Bakanlığınca onaylanır",
+      "Komutanlık sağlık kurulu düzenler; rapor kuvvet komutanlığınca onaylanır",
+      "Gülhane Askerî Tıp Akademisi Profesörler Kurulu raporu düzenler; rapor Milli Savunma Bakanlığı veya İçişleri Bakanlığının onayıyla tekemmül eder",
+      "Sağlık Bakanlığı Yüksek Sağlık Kurulu raporu düzenler; rapor Genelkurmay Başkanlığınca onaylanır"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Yurt içinde tedavisi mümkün olmadığı tespit edilen kişilerin yurt dışına tedavi için gönderilmesinde aşağıdakilerden hangisi yararlanamaz?",
+    "options": [
+      "Aile yardımına müstehak çocukları",
+      "Personelin eşleri",
+      "Bakmakla yükümlü olduğu ana ve babası",
+      "Personelin bakmakla yükümlü olduğu kardeşleri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yurt dışına görev, tahsil, kurs, staj veya dil öğrenimi için gönderilen subay, askerî memur ve astsubayların muayene ve tedavi masrafları hangi belgelere istinaden ödenir?",
+    "options": [
+      "Sağlık kurum veya kuruluşlarından alacakları ve askerî ataşelikler veya konsolosluklarca tasdik edilen faturalara",
+      "Yurt dışı sağlık sigortası poliçesine",
+      "Büyükelçilikçe düzenlenen sağlık raporlarına",
+      "Askerî ataşelikçe verilen harcırah belgesine"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Yurt dışında sürekli veya geçici görevde bulunan personelin ayakta veya meskende yapılan tedavilerinde kullanılacak ilaç bedellerinin yüzde kaçı hasta tarafından ödenir?",
+    "options": [
+      "%25",
+      "%20",
+      "%10",
+      "%30"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisinde ilaç bedellerine katılma yükümlülüğü uygulanmaz?",
+    "options": [
+      "Tatbikat ve manevralarda askerî personelin aile fertlerine",
+      "Barışta görev nedeniyle yurt dışında bulunan askerî personelin eşine",
+      "Savaş halinde askerî personelin sağlık karnesi alma hakkına sahip aile fertlerine",
+      "Kurs için yurt dışında bulunan astsubayın kendisine"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Dış memleketlerdeki tedavi müddeti en çok ne kadardır?",
+    "options": [
+      "Üç yıl",
+      "Bir yıl",
+      "Altı ay",
+      "İki yıl"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Dış memleketlerdeki tedavi süresi altı ayı geçtiği takdirde aşağıdakilerden hangisi yapılır?",
+    "options": [
+      "İlgili yabancı sağlık kurumundan alınan ve tedavinin devamı zaruretini gösteren rapor dış temsilciliklerce gönderilir; müteakip altı ayda bir aynı işlem tekrarlanır",
+      "Tedavinin devamı için Genelkurmay Başkanlığının onayı beklenir",
+      "Tedavi derhal sonlandırılır ve personel yurda döndürülür",
+      "Yeni bir Gülhane Askerî Tıp Akademisi raporu alınması zorunludur"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Dış memleketlerdeki tedavi sırasında raporda gösterilen hastalıktan başka bir hastalık için yapılan tedavinin masrafı bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Her halde ödenir",
+      "Acil haller müstesna ödenmez",
+      "Ancak komutan onayıyla ödenir",
+      "Yalnızca yarısı ödenir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Yabancı devletlerin silahlı kuvvetler mensuplarının ve bakmakla yükümlü oldukları kişilerin sağlık hizmetlerinden yararlandırılması hangi hükümler doğrultusunda yapılır?",
+    "options": [
+      "Yalnızca karşılıklılık ilkesi doğrultusunda",
+      "Uluslararası antlaşmalar ile taraflar arasındaki ikili anlaşmalarda yer alan hükümler doğrultusunda",
+      "Yalnızca Türk mevzuatı hükümleri doğrultusunda",
+      "Yalnızca Sağlık Bakanlığı genelgeleri doğrultusunda"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kıta, karargâh ve askerî kurumlarda tüketime sunulan gıdalar bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Satın alma komisyonunca seçilen gıdalar muayene edilmeden tüketime sunulur",
+      "Yalnızca ordu pazarlarından satın alınan gıdalar tüketime sunulur",
+      "Piyasadan temin edilen gıdalar yalnızca ambalajlı olmak kaydıyla sunulur",
+      "Muayenesi yapılarak temin edilen güvenilir gıda maddeleri tüketime sunulur"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Gıda ve su güvenliği tedbirleri ile kontrol, denetim ve laboratuvar faaliyetlerine ilişkin usul ve esaslar nasıl belirlenir?",
+    "options": [
+      "Talimatnameyle",
+      "Genelgeyle",
+      "Yönetmelikle",
+      "Kanunla"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mesai, çalışma saatleri ve izin esaslarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Subay sınıf okullarında temel eğitimdeki subayların gece izinli ayrılmaları talimatla belirlenir",
+      "Kıta, karargâh ve kurumlarda günlük çalışma saatleri talimatla tespit edilir",
+      "Kıtalarda umumi mesai ve hizmet zamanı kalk borusunda başlar",
+      "Karargâh ve kurumlarda günlük vazife müddeti en az 6 saattir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdaki süre–konu eşleştirmelerinden hangisi yanlıştır?",
+    "options": [
+      "Şikayetlerin sonuçlandırılması – en çok 1 ay",
+      "Yurt dışındaki tedavi müddeti – en çok 2 yıl",
+      "Terhis sonrası tedavinin devamı – en çok 6 ay",
+      "Müracaatların sonuçlandırılması – en çok 1 ay"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdaki konulardan hangisi talimatnamede değil, yönetmelikte düzenlenir?",
+    "options": [
+      "Yoklamaların şekli ve yapılış tarzı",
+      "Garnizon hudutlarının tespiti",
+      "Selamlaşmanın tatbik tarzı",
+      "Sağlık raporları neticesinde yapılacak işlemler"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi Milli Savunma Bakanlığının yetkisinde değildir?",
+    "options": [
+      "Kıyafete ilişkin kısıtlamaların hangi hal, görev, zaman ve kimler hakkında uygulanmayacağının belirlenmesi",
+      "Garnizon komutanlığı görevinin hangi kıta komutanı veya kurum amirince yapılacağının düzenlenmesi",
+      "Amatör askerî spor kulüplerinin kurulmasına müsaade verilmesi",
+      "Üniformanın şekillerinin tespiti"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Sancağa ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Alay teşkilatı bulunmayan her tugaya yönetmeliğe göre sancak verilir",
+      "Sancak, zaruret halinde terk edilebilir",
+      "Sancak, Silahlı Kuvvetlerin şeref timsalidir",
+      "Sancağın muhafazası Silahlı Kuvvetlerin mukaddes vazifesidir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Garnizon komutanlığının devri ile kışla komutanlığının devri bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Garnizon komutanlığı büyük garnizonlarda devredilebilir; kışla komutanlığını ise tümen dahil daha yukarı komutanlar devredebilir",
+      "Her ikisi de yalnız ordu komutanlarınca devredilebilir",
+      "Her ikisi de bütün garnizonlarda ve bütün kışlalarda devredilebilir",
+      "Garnizon komutanlığı tugay ve eşidi birliklerde devredilebilir; kışla komutanlığı devredilemez"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hastalıklarını amirlerine bildirme yükümlülüğü ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Hastalanan subay ve astsubaylar hastalıklarını yalnızca kıta tabibine bildirir",
+      "Hastalanan öğrenciler ile erbaş ve erler hastalıklarını amirlerine derhâl haber vermeye mecburdur",
+      "Hastalanan sivil personel hastalığını yalnızca garnizon komutanlığına bildirir",
+      "Erbaş ve erlerin hastalıklarını bildirmesi amirin takdirine bağlıdır"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi emir verme ve emirlerin yerine getirilmesine ilişkin yanlış bir ifadedir?",
+    "options": [
+      "Her üst, disipline aykırı gördüğü her hale müdahaleye ve emir vermeye görevlidir",
+      "Daha büyük amirin ikinci emrinde ısrar etmesi halinde bu emir yapılır",
+      "Silsile atlanarak emir veren amir, atlanan kademelere bilgi verir",
+      "Müstacel hallerde dahi silsile atlanarak emir verilemez"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Kışla, konak ve ordugâhlarda komutanlığa ilişkin aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Kışla subayı görevi kadrolarda belirtilmemişse kışla komutanınca bir subay veya astsubaya verilir",
+      "Müstakil bir kışlada bulunan kıta komutanı aynı zamanda kışla komutanıdır",
+      "Muhtelif birlik ve kurumların bulunduğu kışlada komutanlık en küçük rütbeli komutana aittir",
+      "Tümen dahil daha yukarı komutanlar kışla komutanlığını rütbece sonra gelene devredebilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî mahallerdeki arama ve kontrolle ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Duyarlı kapıdan geçişte şüphe halinde veya cihaz bulunmayan yerlerde kontrol, emir veya karar olmaksızın elle yapılabilir",
+      "Duyarlı kapıdan geçme yükümlülüğü yalnızca sivillere uygulanır",
+      "Önleme araması yalnızca sulh ceza hâkimi kararıyla yapılabilir",
+      "Önleme araması konutta ve yerleşim yerinde de yapılabilir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Silahlı Kuvvetlerin harp sanatına ve vatan savunmasına ilişkin vazifeleri bakımından aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Silahlı Kuvvetler harp sanatını öğrenmek ve öğretmekle vazifelidir",
+      "Yurt dışındaki görevler TBMM kararıyla yapılır",
+      "Silahlı Kuvvetler harp sanatını yapmakla ve yönetmekle vazifelidir",
+      "Vazifenin ifası için gereken tesisler ve teşkiller kurulur"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerlerin birbirini selamlamasının tatbik tarzı hangi mevzuatta gösterilir?",
+    "options": [
+      "Kanunda",
+      "Genelgede",
+      "Yönetmelikte",
+      "Talimatnamede"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Şikayet üzerine karar verme yetkisi bakımından aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Karar yetkisi şikayet olunana disiplin cezası vermeye yetkili ilk disiplin amirine aittir",
+      "Karar yetkisi şikayet edenin amirine aittir",
+      "Karara karşı şikayet olunan itiraz edebilir",
+      "Karara karşı şikayet eden itiraz edebilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi şikayetin yapılış usulüne ilişkin doğru bir ifadedir?",
+    "options": [
+      "Şikayet edilen amir geçilerek bir derece üstündeki amire başvurulur",
+      "Şikayet yalnızca yazılı yapılabilir",
+      "Şikayet yalnızca garnizon komutanına yapılabilir",
+      "Sözle yapılan şikayetler zabıt tutulmaksızın işleme alınır"
+    ],
+    "answer": 0
+  },
 {
     "q":"İdarî işlerde, fen ve sanat kollarında görev yapan; kanuna göre subaylara muadil ve özel bir silsileye tâbi bulunan asker kimdir?",
     "options":["Astsubay","Askerî Memur","Subay","Uzman Erbaş"],
