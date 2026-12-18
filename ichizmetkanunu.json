@@ -847,7 +847,9 @@
       "Üyeliği askerlik hizmeti süresince askıda kalır; aidat ve diğer mesleki yükümlülükleri ile hakları ortadan kalkmaz",
       "Üyeliği devam eder ancak mesleki hakları askıya alınır"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "Askerlik yükümlülüğünü yapmakta olan yedek subay, yedek astsubay, er ve erbaşların meslek kuruluşu üyelikleri askerlik hizmeti süresince askıda kalır. Bu durum aidat ödeme, diğer mesleki yükümlülükler ve hakları ortadan kaldırmaz."
   },
   {
     "q": "Amatör askerî spor kulüplerinin kurulması için kimin müsaadesi gerekir?",
@@ -857,7 +859,9 @@
       "Gençlik ve Spor Bakanlığının",
       "Genelkurmay Başkanlığının"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "Amatör askerî spor kulüplerinin kurulması için Milli Savunma Bakanlığının müsaadesi ile ilgili makamlara müracaat edilir."
   },
   {
     "q": "Silahlı Kuvvetler mensupları amatör askerî spor kulüplerini nerede kurabilir?",
@@ -867,7 +871,9 @@
       "İl sınırları içinde",
       "Garnizon sınırları içinde"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "TSK mensupları, amatör askerî spor kulüplerini kendi kıta, karargâh ve kurumları içinde kurabilir ve bu kulüplerde faaliyette bulunabilir."
   },
   {
     "q": "Harp ve vazife malulleri ile gazilerin rehabilitasyon amacıyla kurduğu spor kulüplerinin TSK spor tesislerinden yararlanmasına kim izin verebilir?",
@@ -877,7 +883,9 @@
       "Genelkurmay Başkanlığı",
       "Milli Savunma Bakanlığı"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "Harp ve vazife malulleri ile gazilerin rehabilitasyon amacıyla kurduğu spor kulüplerinin TSK spor tesislerinden yararlanmasına Milli Savunma Bakanlığınca izin verilebilir."
   },
   {
     "q": "I. Siyasi partiye girmek\nII. Siyasi gösteriye karışmak\nIII. Siyasi olmayan bir cemiyetin faal olmayan üyeliğine girmek\nIV. Siyasi amaçla beyanat vermek\n\nYukarıdakilerden hangileri Silahlı Kuvvetler mensuplarına yasaklanmıştır?",
@@ -887,7 +895,9 @@
       "II, III ve IV",
       "I, III ve IV"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "Siyasi partiye girmek, siyasi gösteri ve toplantılara karışmak ve bu amaçla nutuk veya beyanat vermek yasaktır (I, II, IV). Siyasi olmayan cemiyet ve spor kulüplerinin faal olmayan üyeliğine girmek (III) ise serbesttir; üye olanlar durumlarını Milli Savunma Bakanlığına bildirir."
   },
   {
     "q": "I. Meslek kuruluşlarına üye olamazlar.\nII. Meslek kuruluşlarının organlarında görev alamazlar.\nIII. Mesleklerini hiçbir şekilde yapamazlar.\n\nSilahlı Kuvvetler mensuplarının kanunla kurulan meslek kuruluşlarıyla ilgili olarak yukarıdakilerden hangileri doğrudur?",
@@ -897,7 +907,9 @@
       "II ve III",
       "I, II ve III"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 43",
+    "aciklama": "Kanunla kurulan meslek kuruluşlarına üye olunamaz ve organlarında görev alınamaz (I, II). III yanlıştır: mesleklerini serbestçe icra etmelerine, meslekleriyle ilgili görevlerde çalışmalarına engel yoktur."
   },
   {
     "q": "Askerlerin birbirini selamlaması için aşağıdakilerden hangisi doğrudur?",
@@ -907,7 +919,9 @@
       "Yalnızca hizmet esnasında selamlamak zorundadırlar; uygulama biçimi kanunda gösterilir",
       "Yalnızca üniformalı iken selamlamak zorundadırlar; uygulama biçimi yönetmelikte gösterilir"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 44",
+    "aciklama": "Askerler her zaman ve her yerde birbirlerini selamlamaya mecburdur. Bunun uygulama biçimi talimatnamede gösterilmiştir."
   },
   {
     "q": "Garnizon nedir?",
@@ -917,7 +931,9 @@
       "İçinde ve civarında kıta, karargâh veya askerî kurum bulunan meskûn yerler",
       "Askerin açıkta çadır ve barakalarda yerleştirildiği saha"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 45",
+    "aciklama": "Garnizon, içinde ve civarında kıta, karargâh veya askerî kurum yerleşmiş meskûn yerlere denir."
   },
   {
     "q": "Garnizonların sınırları nasıl belirlenir?",
@@ -927,7 +943,9 @@
       "Talimatnamede belirtilecek esaslar dahilinde",
       "Genelkurmay genelgesiyle"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 45",
+    "aciklama": "Garnizonların sınırları, talimatnamede belirtilecek esaslar dahilinde tespit olunur."
   },
   {
     "q": "Garnizon komutanlığı görevinin hangi kıta komutanı veya kurum amiri tarafından yapılacağını kim düzenler?",
@@ -937,7 +955,9 @@
       "Genelkurmay Başkanlığı",
       "İçişleri Bakanlığı"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 46",
+    "aciklama": "Garnizon komutanlığı görevinin hangi kıta komutanı veya kurum amiri tarafından yapılacağı Milli Savunma Bakanlığınca düzenlenir."
   },
   {
     "q": "Garnizon komutanlığı görevinin yürütülmesi için garnizondaki kıta, karargâh ve kurumların dışında kadro ve teşkil oluşturma yetkisi kime aittir?",
@@ -957,7 +977,9 @@
       "Eğitim amiri",
       "Sevk ve idare amiri"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 47",
+    "aciklama": "Garnizon komutanı, garnizona dahil bütün kıta ve askerî kurumların disiplin amiridir."
   },
   {
     "q": "Garnizon komutanlığına ait hizmetler ve devlet büyüklerinin garnizona gelişlerinde alınacak güvenlik önlemleri nerede gösterilir?",
@@ -967,7 +989,9 @@
       "Milli Savunma ve İçişleri Bakanlarınca müştereken hazırlanacak yönetmelikte",
       "Cumhurbaşkanlığı kararnamesinde"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 47",
+    "aciklama": "Garnizon komutanlığına ait hizmetler, sivil makamlarla ilişkiler ve devlet büyüklerinin garnizona gelişlerinde alınacak güvenlik önlemleri Milli Savunma ve İçişleri Bakanlarınca müştereken hazırlanacak bir yönetmelikte gösterilir."
   },
   {
     "q": "Koruma hizmeti ile görevlendirilen asker kişiler hangi sıfat ve yetkilere sahiptir?",
@@ -977,7 +1001,9 @@
       "Zabıta ve devriye",
       "Kolluk ve zabıta"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 47",
+    "aciklama": "Koruma hizmeti ile görevlendirilen asker kişiler, karakol, karakol nöbetçisi ve devriye sıfat ve yetkilerine sahiptir."
   },
   {
     "q": "Koruma görevlileri, korudukları kişiye karşı silahlı saldırıya teşebbüs edilmesi hâlinde ne yapabilir?",
@@ -987,7 +1013,9 @@
       "Yalnızca saldırganı silahsızlandırmaya çalışabilir",
       "Önce sözle ihtarda bulunur"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 47",
+    "aciklama": "Korudukları kişiye karşı silahlı saldırıya teşebbüs edilmesi hâlinde koruma görevlileri doğruca ve duraksamadan hedefe ateş edebilirler. Önce ihtar ateşi şartı yoktur."
   },
   {
     "q": "Garnizon komutanları, hangi garnizonlarda komutanlığı rütbece kendisinden sonra gelen kıta komutanına devredebilir?",
@@ -997,7 +1025,9 @@
       "Yalnızca ordu merkezlerinin bulunduğu garnizonlarda",
       "Tümen ve eşidi kurumlar ile daha büyük kıta ve kurumların bulunduğu büyük garnizonlarda"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 48",
+    "aciklama": "Büyük garnizonlarda (tümen ve eşidi askerî kurumlar ile daha büyük kıta ve kurumların bulunduğu yerlerde) garnizon komutanı, komutanlığı rütbece kendisinden sonra gelen kıta komutanına devredebilir."
   },
   {
     "q": "Garnizon komutanları, garnizona ait her türlü konuda hangi komutanlıklara bağlıdır?",
@@ -1007,7 +1037,9 @@
       "Yalnızca Genelkurmay Başkanlığına",
       "Bulundukları mıntıkadaki tümen, kolordu ve ordu komutanlıklarına"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 49",
+    "aciklama": "Garnizon komutanları, garnizona ait her türlü hususta mıntıkalarında bulundukları tümen, kolordu ve ordu (deniz ve havada eşidi) komutanlıklarına bağlıdır."
   },
   {
     "q": "Olağan düzenin dışında kalan veya istisnai hâllerde garnizon komutanlığı görevinin kimce yapılacağını kim düzenler?",
@@ -1017,7 +1049,9 @@
       "Garnizon komutanları",
       "Kuvvet komutanlıkları"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 50",
+    "aciklama": "Maddelerde belirtilen hükümler dışında veya istisnai hâllerde garnizon komutanlığı görevinin hangi kıta komutanı veya kurum amiri tarafından yapılacağı Milli Savunma Bakanlığınca düzenlenir."
   },
   {
     "q": "I. Garnizon komutanı garnizondaki bütün kıta ve askerî kurumların disiplin amiridir.\nII. Büyük garnizonlarda garnizon komutanlığı rütbece sonra gelene devredilebilir.\nIII. Garnizon komutanları, her türlü konuda mıntıkalarındaki tümen, kolordu ve ordu komutanlıklarına bağlıdır.\n\nYukarıdakilerden hangileri doğrudur?",
@@ -1027,7 +1061,9 @@
       "II ve III",
       "I, II ve III"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 47, 48 ve 49",
+    "aciklama": "I Madde 47'de (garnizon komutanı disiplin amiridir), II Madde 48'de (büyük garnizonlarda devir), III Madde 49'da (tümen, kolordu, ordu komutanlıklarına bağlılık) yer alır. Üçü de doğrudur."
   },
   {
     "q": "Askerlerin muvakkat bir süre için açıkta çadır, baraka veya zeminliklerde yerleştirildiği sahaya ne ad verilir?",
@@ -1037,7 +1073,9 @@
       "Garnizon",
       "Konak"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 51",
+    "aciklama": "Ordugâh, askerlerin muvakkat bir zaman için açıkta çadır veya baraka ve zeminliklerde yerleştirildiği sahadır."
   },
   {
     "q": "Askerlerin hazar ve seferde muvakkat bir süre için meskûn yerlerde yerleşmesine ne ad verilir?",
@@ -1047,7 +1085,9 @@
       "Konak",
       "Garnizon"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 51",
+    "aciklama": "Konak, askerlerin hazarda ve seferde muvakkat bir zaman için meskûn yerlerde yerleşmesidir."
   },
   {
     "q": "Aşağıdakilerden hangisi kışla olarak kabul edilir?",
@@ -1057,7 +1097,9 @@
       "Garnizon sınırları içindeki sivil binalar",
       "Askerlerin açıkta çadırlarda yerleştirildiği saha"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 51",
+    "aciklama": "Karargâh ve askerî kurumlar ile Deniz Kuvvetleri teşkilâtında bulunan gemiler gibi askerî tesisler de kışla olarak mütalaa edilir."
   },
   {
     "q": "I. Askerin barındırıldığı ve hizmet gördüğü tek bir bina\nII. Toplu hâlde bulunan muhtelif binalar ile müştemilat ve arazi\nIII. Karargâh ve askerî kurumlar gibi askerî tesisler\nIV. Hazar ve seferde meskûn yerlerde geçici yerleşme\n\nYukarıdakilerden hangileri kışla kapsamında değerlendirilir?",
@@ -1067,7 +1109,9 @@
       "I, II ve III",
       "I, III ve IV"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 51",
+    "aciklama": "Kışla, askerin barındırıldığı ve hizmet gördüğü tek bina veya toplu hâldeki binalar ile müştemilat ve arazidir. Karargâh ve askerî kurumlar gibi tesisler de kışla sayılır (I, II, III). Hazar ve seferde meskûn yerlerde geçici yerleşme ise konaktır (IV)."
   },
   {
     "q": "Müstakil olarak bir kışlada bulunan kıta komutanı için aşağıdakilerden hangisi doğrudur?",
@@ -1077,7 +1121,9 @@
       "Kışla komutanlığı en kıdemli astsubaya aittir",
       "Aynı zamanda o kışlanın komutanıdır"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 52",
+    "aciklama": "Müstakil olarak bir kışla, konak veya ordugâhta bulunan kıta ya da askerî kurumun komutan veya amiri aynı zamanda o yerin kışla, konak veya ordugâh komutanıdır."
   },
   {
     "q": "Muhtelif birlik ve kurumların bir arada bulunduğu kışlada komutanlık kime aittir?",
@@ -1087,7 +1133,9 @@
       "En eski birliğin komutanına",
       "Rütbece en küçük kıta komutanına"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 52",
+    "aciklama": "Muhtelif birlik ve kurumların bir arada bulunduğu kışla, konak ve ordugâhlarda komutanlık en büyük rütbeli komutan veya amire aittir."
   },
   {
     "q": "Kışla binaları ve teşhizatının daima iyi hâlde bulunmasını sağlamakla görevli subay veya astsubaya ne ad verilir?",
@@ -1097,7 +1145,9 @@
       "Kışla subayı",
       "Garnizon subayı"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 53",
+    "aciklama": "Her kışlada, kışla binaları ve teşhizatının iyi hâlde bulunmasını sağlamakla görevli bir subay veya astsubay bulunur; buna kışla subayı denir."
   },
   {
     "q": "Kışla subayı görevinin kim tarafından yapılacağı kadro ve talimatlarda gösterilmemişse bu görev kim tarafından kime verilir?",
@@ -1107,7 +1157,9 @@
       "Garnizon komutanı tarafından kışladaki bir subaya",
       "Kışla komutanı tarafından kışladaki bir uzman erbaşa"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 53",
+    "aciklama": "Bu görevin kim tarafından yapılacağı kadrolarda ve talimatlarda gösterilmemişse kışla komutanı, emrindeki subay veya astsubaylardan birine bu görevi verir."
   },
   {
     "q": "Kışla komutanlığı görevini rütbece kendisinden sonra gelene devredebilecek olanlar aşağıdakilerden hangisidir?",
@@ -1117,7 +1169,9 @@
       "Tümen (dahil) ve daha yukarı kıta komutanları ile eşidi kurum amirleri",
       "Yalnızca kolordu ve ordu komutanları"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 54",
+    "aciklama": "Tümen (dahil) ve daha yukarı kıta komutanları ile eşidi kurum amirleri, kışla komutanlığı görevini rütbece kendisinden sonra gelene devredebilir."
   },
   {
     "q": "Kıta, karargâh ve kurumlarda günde kaç defa yoklama yapılır?",
@@ -1127,7 +1181,9 @@
       "Bir (sabah)",
       "Dört (sabah, öğle, akşam, gece)"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 55",
+    "aciklama": "Kıta, karargâh ve kurumlarda biri sabah, biri akşam, biri gece olmak üzere günde üç defa yoklama yapılır."
   },
   {
     "q": "Aşağıdakilerden hangisi yoklamanın amaçlarından biri değildir?",
@@ -1137,7 +1193,9 @@
       "Malzeme ve eşyada bir vukuat olup olmadığını öğrenmek",
       "Personelin performansını değerlendirmek"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 55",
+    "aciklama": "Yoklamanın amacı insan ve hayvan mevcutlarını anlamak ve silah, malzeme ve eşyada bir vukuat olup olmadığını öğrenmektir. Personelin performansını değerlendirmek amaçlarından değildir."
   },
   {
     "q": "Yoklamaların şekli ve yapılış tarzı nerede gösterilir?",
@@ -1147,7 +1205,9 @@
       "Yönetmelikte",
       "Kanunda"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 55",
+    "aciklama": "Yoklamaların şekli ve yapılış tarzı talimatnamede gösterilir."
   },
   {
     "q": "Muayyen yoklamalardan başka, kesin bir lüzum görülürse yoklama kimin emriyle yapılabilir?",
@@ -1157,7 +1217,9 @@
       "Kışla komutanının",
       "Kıta komutanının"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 56",
+    "aciklama": "Kesin bir lüzum görülürse muayyen yoklamalardan başka, kışla komutanı tarafından verilecek emir üzerine de yoklama yapılabilir."
   },
   {
     "q": "Önleme araması, gecikmesinde sakınca bulunan hâllerde aşağıdakilerden hangisinin yazılı emriyle yapılabilir?",
@@ -1167,7 +1229,9 @@
       "Yalnızca askerî savcının",
       "Yalnızca garnizon komutanının"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Gecikmesinde sakınca bulunan hâllerde, 24 saat içinde görevli hâkimin onayına sunulması şartıyla askerî birlik komutanının, askerî kurum amirinin ya da hukuk hizmetleri başkanı veya birim amirinin yazılı emriyle önleme araması yapılabilir."
   },
   {
     "q": "Önleme araması aşağıdakilerden hangisinin kararıyla yapılabilir?",
@@ -1177,7 +1241,9 @@
       "Yalnızca Milli Savunma Bakanının kararıyla",
       "Usulüne göre verilmiş sulh ceza hâkimi kararıyla"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Önleme araması, usulüne göre verilmiş sulh ceza hâkimi kararıyla yapılır. Gecikmesinde sakınca bulunan hâllerde yetkili komutan veya amirin yazılı emri de yeterlidir, ancak 24 saat içinde hâkim onayına sunulur."
   },
   {
     "q": "Önleme aramasında aşağıdakilerden hangisi aranabilir?",
@@ -1187,7 +1253,9 @@
       "Kişilerin üstü, araçları, özel kâğıtları ve eşyası",
       "Kişilerin üstü, konutu ve eklentileri"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Askerî mahallerde kişilerin üstü, araçları, özel kâğıtları ve eşyası aranabilir."
   },
   {
     "q": "Önleme araması aşağıdakilerden hangisinde yapılamaz?",
@@ -1197,7 +1265,9 @@
       "Kışla koğuşlarında",
       "Askerî araçlarda"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Konutta, yerleşim yerinde ve eklentilerinde önleme araması yapılamaz."
   },
   {
     "q": "Önleme araması sonucunda elde edilen suç delilleri hakkında ne yapılır?",
@@ -1207,7 +1277,9 @@
       "Arşivlenmek üzere kuvvet komutanlığına gönderilir",
       "Koruma altına alınır ve Ceza Muhakemesi Kanunu hükümlerine göre işlem yapılır"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Suç delilleri koruma altına alınır ve 5271 sayılı Ceza Muhakemesi Kanunu hükümlerine göre gerekli işlemler yapılır."
   },
   {
     "q": "Önleme aramasının sonucu kime ve nasıl bildirilir?",
@@ -1217,7 +1289,9 @@
       "Aranan kişiye yazılı olarak",
       "Garnizon komutanlığına sözlü olarak"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Aramanın sonucu, arama kararı veya emri veren merci ya da makama bir tutanakla bildirilir."
   },
   {
     "q": "Önleme aramasının uygulanmasına ilişkin usul ve esaslar nasıl düzenlenir?",
@@ -1227,7 +1301,9 @@
       "Genelkurmay Başkanlığınca çıkarılan talimatnameyle",
       "İçişleri Bakanlığınca çıkarılan yönetmelikle"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 56/A",
+    "aciklama": "Maddenin uygulanmasına ilişkin usul ve esaslar Milli Savunma Bakanlığı tarafından çıkarılan yönetmelikle düzenlenir."
   },
   {
     "q": "Askerî mahallere girmek veya çıkmak isteyen kişiler (asker kişiler dahil) nereden geçmek zorundadır?",
@@ -1237,7 +1313,9 @@
       "Nöbetçi kulübesinden",
       "Duyarlı kapıdan"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 56/B",
+    "aciklama": "Asker kişiler dahil askerî mahallere girmek veya çıkmak isteyenler duyarlı kapıdan geçmek zorundadır."
   },
   {
     "q": "Teknik cihazların ikazı sürdüğü hâlde askerî mahalle girmek isteyen kişi için aşağıdakilerden hangisi doğrudur?",
@@ -1247,7 +1325,9 @@
       "Üst rütbeli ise kontrolsüz girebilir",
       "Amirinin izniyle kontrolsüz girebilir"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 56/B",
+    "aciklama": "Teknik cihazların ikazı sürerse kişi ancak elle kontrolü kabul ettiği takdirde askerî mahalle girebilir. Rütbe veya amirin izni bu kontrolü ortadan kaldırmaz."
   },
   {
     "q": "Şüphe hâlinde veya teknik cihazların bulunmadığı yerlerde askerî mahallere girişte kontrol nasıl yapılır?",
@@ -1257,7 +1337,9 @@
       "Herhangi bir emir veya karar aranmaksızın elle yapılabilir",
       "Yalnızca savcılık talebiyle yapılabilir"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 56/B",
+    "aciklama": "Şüphe hâlinde veya teknik cihazların bulunmadığı yerlerde, herhangi bir emir veya karar olmaksızın kontrol elle yapılabilir."
   },
   {
     "q": "Türk Silahlı Kuvvetlerinde sağlık hizmetlerinin yerine getirilmesinden kimler sorumludur?",
@@ -1267,7 +1349,9 @@
       "Yalnızca Sağlık Bakanlığı",
       "Yalnızca kıta ve kurum tabipleri"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 57",
+    "aciklama": "Sağlık hizmetinin yerine getirilmesinden kıta komutanları, karargâh veya askerî kurum amirleri ile bunların tabipleri sorumludur."
   },
   {
     "q": "TSK sağlık teşkillerindeki sağlık hizmetleri hangi standartlara göre yürütülür?",
@@ -1277,7 +1361,9 @@
       "Harekât ihtiyaçları hariç, ulusal sağlık mevzuatındaki hizmet standartlarına göre",
       "Askerî sağlık talimatnamelerindeki standartlara göre"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 57",
+    "aciklama": "TSK sağlık teşkillerindeki hizmetler, harekât ihtiyaçları hariç, ulusal sağlık mevzuatındaki hizmet standartlarına göre yürütülür."
   },
   {
     "q": "TSK sağlık işlerinde esas olan nedir?",
@@ -1287,7 +1373,9 @@
       "Yalnızca askerlerin fizik durumlarının takibi",
       "Askerlerin fizik ve moral durumlarının takibi ile koruyucu ve askerî sağlık hizmetlerinin yürütülmesi"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 57",
+    "aciklama": "TSK sağlık işlerinde askerlerin fizik ve moral durumlarının takibi ile koruyucu ve askerî sağlık hizmetlerinin yürütülmesi esastır."
   },
   {
     "q": "Aşağıdakilerden hangisi koruyucu sağlık hizmetleri kapsamında değil, askerî sağlık hizmetleri kapsamında sayılmıştır?",
@@ -1297,7 +1385,9 @@
       "İş sağlığı ve güvenliği",
       "Bağışıklama"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 58",
+    "aciklama": "Tahliye ve tedavi, askerî sağlık hizmetleri kapsamında sayılmıştır. Tütün ve madde kullanımının önlenmesi, iş sağlığı ve güvenliği ile bağışıklama ise koruyucu sağlık hizmetleri kapsamındadır."
   },
   {
     "q": "Aşağıdakilerden hangisi askerî sağlık hizmetleri kapsamında yer almaz?",
@@ -1307,7 +1397,9 @@
       "Sağlık lojistiği",
       "Okul sağlığı"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 58",
+    "aciklama": "Göreve uyarlık ve elverişlilik kontrolleri, sağlık raporu kontrolü ve sağlık lojistiği askerî sağlık hizmetlerindendir. Okul sağlığı ise koruyucu sağlık hizmetleri kapsamında sayılmıştır."
   },
   {
     "q": "I. Bağışıklama\nII. Tedavi\nIII. İş sağlığı ve güvenliği\nIV. Tahliye\n\nYukarıdakilerden hangileri koruyucu sağlık hizmetleri kapsamındadır?",
@@ -1317,7 +1409,9 @@
       "I ve III",
       "III ve IV"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 58",
+    "aciklama": "Bağışıklama (I) ve iş sağlığı ve güvenliği (III) koruyucu sağlık hizmetleridir. Tedavi (II) ve tahliye (IV) askerî sağlık hizmetleri kapsamındadır."
   },
   {
     "q": "Aşağıdakilerden hangisi sağlık açısından göreve uyarlık ve elverişlilik kontrollerine tabi tutulabilecekler arasında sayılmamıştır?",
@@ -1327,7 +1421,9 @@
       "Sivil personel",
       "Erbaş ve erlerin adayları"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 59",
+    "aciklama": "Subay, astsubay, uzman jandarma, sivil personel, askerî öğrenciler, erbaş ve erler ile bunların adayları göreve uyarlık ve elverişlilik kontrollerine tabi tutulabilir. Emekli personel bu sayımda yer almaz."
   },
   {
     "q": "Kadroda gösterilen tabip mevcut değilse aşağıdakilerden hangisi uygulanır?",
@@ -1337,7 +1433,9 @@
       "Kıta komutanı kadro dışı bir erbaşı tabip olarak görevlendirir",
       "Hastalar doğrudan sivil hastaneye sevk edilir"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 60",
+    "aciklama": "Kadroda gösterilen tabip mevcut değilse aynı yerdeki başka bir kıta, karargâh veya askerî kurum tabibi ya da Sağlık Bakanlığınca görevlendirilen yeterli sayıda tabip, tabip olarak görevlendirilir."
   },
   {
     "q": "Tabip görevlendirilmesinin mümkün olmadığı hâllerde sağlık hizmetleri nasıl yürütülür?",
@@ -1347,7 +1445,9 @@
       "En yakın resmî sağlık hizmet sunucusundan ya da SGK ile sözleşmeli sağlık hizmet sunucularından yararlanılarak",
       "Yalnızca askerî hastanelerden yararlanılarak"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 60",
+    "aciklama": "Tabip görevlendirilmesi mümkün değilse en yakın resmî sağlık hizmet sunucusundan ya da Sosyal Güvenlik Kurumu ile sözleşmeli sağlık hizmet sunucularından yararlanılarak sağlık hizmetleri yürütülür."
   },
   {
     "q": "Aşağıdakilerden hangisi hastalığını amirlerine bildirmekle yükümlü personel arasında sayılmamıştır?",
@@ -1357,7 +1457,9 @@
       "Emekli subaylar",
       "Uzman erbaşlar"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 61",
+    "aciklama": "Hastalığını amirlerine bildirme yükümlülüğü subay, astsubay, uzman jandarma, uzman erbaşlar ve sivil personel içindir. Emekli subaylar bu hükümde sayılmamıştır."
   },
   {
     "q": "Hastalıklarını bildiren subay, astsubay, uzman jandarma, uzman erbaş ve sivil personeli amirleri öncelikle nereye gönderir?",
@@ -1367,7 +1469,9 @@
       "En yakın sivil hastaneye",
       "Garnizon komutanlığının sağlık birimine"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 61",
+    "aciklama": "Amirler hastalığını bildiren personeli öncelikle kendi kıta, karargâh ve askerî kurumlarının tabiplerine gönderir."
   },
   {
     "q": "Üst basamak sağlık hizmet sunucularına sevk işlemleri ile buralardaki muayene ve tedaviler hangi kanunun esaslarına göre yürütülür?",
@@ -1377,7 +1481,9 @@
       "1111 sayılı Askerlik Kanunu",
       "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 61",
+    "aciklama": "Üst basamak sağlık hizmet sunucularına sevk işlemleri ile buralardaki muayene ve tedaviler 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu esaslarına göre yürütülür."
   },
   {
     "q": "Hastalanan öğrenciler ile erbaş ve erler, hastalıklarını amirlerine ne zaman haber vermek zorundadır?",
@@ -1387,7 +1493,9 @@
       "Vizite saatinde",
       "Üç gün içinde"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Hastalanan öğrenciler ile erbaş ve erler hastalıklarını amirlerine derhâl haber vermeye mecburdur."
   },
   {
     "q": "Hastalanan er, mesai saati dışında kime gösterilir?",
@@ -1397,7 +1505,9 @@
       "Kıta tabibine",
       "Garnizon tabibine"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Hasta, vizite zamanında kıta, karargâh veya askerî kurum tabibine, mesai saati dışında ise nöbetçi tabibe gösterilir."
   },
   {
     "q": "Hastalar acil hâllerde nasıl işlem görür?",
@@ -1407,7 +1517,9 @@
       "Doğrudan en yakın askerî veya sivil sağlık teşkiline gönderilir ya da ulusal acil sağlık sisteminden yararlandırılır",
       "Yalnızca askerî hastaneye gönderilir"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Acil hâllerde hastalar doğrudan en yakın askerî veya sivil sağlık teşkiline gönderilir ya da ulusal acil sağlık sisteminden yararlandırılır."
   },
   {
     "q": "Hastalanmış olduğu hâlde bunu bildirmediği tespit edilenleri muayene ve tedaviye göndermeye kim yetkilidir?",
@@ -1417,7 +1529,9 @@
       "Yalnızca garnizon komutanları",
       "Yalnızca nöbetçi subaylar"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Amirler, hastalanmış olmakla birlikte bu durumu bildirmediği tespit edilenleri muayene ve tedaviye ya da kontrole göndermeye yetkilidir."
   },
   {
     "q": "Hayati önemi haiz hastalığı resmî sağlık kurulu raporuyla tespit edilen ve genel sağlık sigortası dışında başlanmış tedavisi sürerken terhis edilen bir erin, sigortadan hemen yararlanamaması hâlinde tedavisine en fazla ne kadar süreyle devam olunur?",
@@ -1447,7 +1561,9 @@
       "Hastanın kendisi öder, sonradan geri alınır",
       "İlgisine göre Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "5510 sayılı Kanun uyarınca terhis sonrası da sağlık hizmetlerinden yararlandırılmaya devam edilenlerin tedavileri süresince ödenmesi gereken yol ücretleri ve gündelikleri, ilgisine göre Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden karşılanır."
   },
   {
     "q": "Terhis sonrası tedavisi sürecek olanların Sağlık Bakanlığı veya üniversite hastanelerine sevkini kim sağlar?",
@@ -1457,7 +1573,9 @@
       "Garnizon komutanlıkları",
       "Eski birliklerinin komutanlıkları"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Terhisten sonra tedavisine devam olunacakların hastanelere sevkleri, yerleşim yerlerindeki veya yerleşim yerlerine en yakın askerlik şubeleri tarafından sağlanır."
   },
   {
     "q": "Terhis sonrası tedavi için sevk edilenlerin yol ücretinde ve gündeliğinde hangi esaslar uygulanır?",
@@ -1467,7 +1585,9 @@
       "Şehirlerarası karayolu toplu taşıma ücreti; en yüksek dereceli devlet memuru gündeliği",
       "Şehirlerarası demiryolu bilet ücreti; en yüksek dereceli devlet memuru gündeliği"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Yol ücretinin ödenmesinde şehirlerarası karayolu toplu taşım vasıtaları ücretleri, gündelikte ise en düşük dereceli devlet memuru gündeliği esas alınır."
   },
   {
     "q": "Terhis sonrası tedavi için sevk edilenlere yol ücreti ve gündelikleri kim tarafından nasıl ödenir?",
@@ -1477,7 +1597,9 @@
       "SGK tarafından geri ödemeli olarak",
       "Sevk eden askerlik şubesi tarafından peşin veya avans olarak"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 62",
+    "aciklama": "Gidiş ve dönüş yol ücreti ile gidiş ve dönüş süresi için gündelik, sevk eden askerlik şubesi tarafından peşin veya avans olarak ödenir."
   },
   {
     "q": "Görevli olduğu yerden başka bir yerde hastalanan personel, hastalığını kime bildirir?",
@@ -1487,7 +1609,9 @@
       "Kendi kıtasındaki kışla komutanına",
       "Yalnızca garnizon komutanlığına"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 63",
+    "aciklama": "Görevli olduğu yerden başka bir yerde hastalanan personel, hastalığını bulunduğu mahaldeki en yakın kıta komutanlığına ya da karargâh veya askerî kurum amirliğine haber verir."
   },
   {
     "q": "İzindeyken hastalanan hangi personel, tercihine göre askerî veya sivil sağlık hizmet sunucularına müracaat edebilir?",
@@ -1497,7 +1621,9 @@
       "Subay, astsubay, uzman jandarma, uzman erbaşlar ile sivil personel",
       "Erbaş ve erler"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 63",
+    "aciklama": "İzindeyken hastalanan subay, astsubay, uzman jandarma, uzman erbaşlar ile sivil personel, tercihlerine göre askerî veya sivil sağlık hizmet sunucularına müracaat edebilir. Uzman erbaşlar hariç erbaş ve erler ile öğrenciler için bu serbestlik yoktur."
   },
   {
     "q": "Garnizon komutanlığı ya da kıta, karargâh veya askerî kurumun bulunmadığı yerde hastalananlar nereye müracaat eder?",
@@ -1507,7 +1633,9 @@
       "En yakın askerî hastaneye",
       "En yakın askerlik şubesine"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 63",
+    "aciklama": "Garnizon komutanlığı veya kıta, karargâh ya da askerî kurumun bulunmadığı yerlerde hastalananlar, bulundukları yerdeki sivil sağlık hizmet sunucularına müracaat eder."
   },
   {
     "q": "Acil vakalarda hasta nereye müracaat eder ve durumunu kime bildirir?",
@@ -1517,7 +1645,9 @@
       "En yakın askerî sağlık kuruluşuna gider; garnizon komutanlığına bildirir",
       "Önce amirinden izin alarak en yakın askerî hastaneye gider"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 64",
+    "aciklama": "Acil vakalarda hasta en yakın askerî veya sivil sağlık hizmet sunucusuna müracaat eder ve durumunu mümkün olan en kısa sürede amirine bildirir."
   },
   {
     "q": "Muayene ve tedavi giderleri ile nakil ve sevk giderleri doğrudan Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden karşılanacak olanlar aşağıdakilerden hangisidir?",
@@ -1527,7 +1657,9 @@
       "Yalnızca harekâtta yaralananlar",
       "Tüm askerî personel"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 65",
+    "aciklama": "Genel sağlık sigortalısı sayılmayanlar ile sigortadan bakmakla yükümlü olunan kişi sıfatıyla yararlanması mümkün olmayanların muayene, tedavi, nakil ve sevk giderleri ilgisine göre Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden karşılanır."
   },
   {
     "q": "Üs bölgesi gibi yerlerde ilaçların eczaneden temin edilip hastaya ulaştırılamaması ve sevklerin emniyetli yapılamaması hâlinde, birlik envanterindeki ilaç ve tıbbi sarf malzemesi personelin tedavisinde kullanılırsa personelden ne alınır?",
@@ -1537,7 +1669,9 @@
       "Herhangi bir ücret veya katılım payı alınmaz",
       "Yalnızca katılım payı alınır"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 65",
+    "aciklama": "Bu hâllerde birlik envanterindeki ilaç ve tıbbi sarf malzemesi personelin tedavisinde kullanılabilir. Bunun için personelden herhangi bir ücret veya katılım payı alınmaz."
   },
   {
     "q": "Birlik envanterindeki ilaç ve tıbbi sarf malzemesinin personelin tedavisinde kullanılmasına ilişkin usul ve esaslar kim tarafından belirlenir?",
@@ -1547,7 +1681,9 @@
       "Kuvvet komutanlıkları",
       "Milli Savunma Bakanlığı"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 65",
+    "aciklama": "Envanterdeki ilaç ve tıbbi sarf malzemesinin kullanımına ilişkin usul ve esaslar Millî Savunma Bakanlığınca belirlenir."
   },
   {
     "q": "Subay, astsubay, uzman jandarma, sivil personel, askerî öğrenciler ile erbaş ve erlerin vefatı hâlinde cenaze giderleri ve cenazenin talep edilen yere nakli nereden karşılanır?",
@@ -1557,7 +1693,9 @@
       "Önce ailesince ödenir, sonra geri alınır",
       "Genelkurmay Başkanlığı bütçesinden"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 66",
+    "aciklama": "Vefat hâlinde genel hükümlere göre belirlenecek cenaze giderleri ile cenazenin talep edilen yere nakli, ilgisine göre Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı bütçesinden karşılanır."
   },
   {
     "q": "Yurt dışında bulunan personelin hangi yakınlarının ölümü hâlinde cenazeyi yurda getirmek için gereken zorunlu giderler ödenir?",
@@ -1567,7 +1705,9 @@
       "Eş, üst soy, alt soy, kardeşler, evlat edinen ve evlatlık ile üvey çocuklar",
       "Yalnızca eş ve çocuklar"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 66",
+    "aciklama": "Yurt dışında bulunanların eş, üst soy, alt soy, erkek ve kız kardeşleri, evlat edinen ve evlatlık ile üvey çocuklarının ölümü hâlinde, cenazeyi yurda getirmek için zorunlu giderler ödenir."
   },
   {
     "q": "I. Eş\nII. Üst soy\nIII. Kayınpeder\nIV. Üvey çocuk\n\nYukarıdakilerden hangilerinin yurt dışında ölümü hâlinde cenazeyi yurda getirmek için yapılması zorunlu giderler ödenir?",
@@ -1577,7 +1717,9 @@
       "I, II ve IV",
       "I, III ve IV"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 66",
+    "aciklama": "Eş (I), üst soy (II) ve üvey çocuk (IV) madde kapsamındadır. Kayınpeder (III) sayılan yakınlar arasında yer almaz."
   },
   {
     "q": "Askerlik hizmetini yaparken vefat eden erbaş ve erlerin mezar yapım giderleri için aşağıdakilerden hangisi doğrudur?",
@@ -1587,7 +1729,9 @@
       "Ailesi tarafından karşılanır",
       "Cenaze giderine dahil olup ayrıca ödenmez"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 66",
+    "aciklama": "Askerlik hizmetini yaparken vefat eden erbaş ve erlerin mezar yapım giderleri, cenaze giderlerine ilişkin hükümlere göre ayrıca ödenir."
   },
   {
     "q": "Askerî veya sivil sağlık hizmet sunucularınca düzenlenen sağlık raporları sonucunda yapılacak işlemler nasıl belirlenir?",
@@ -1597,7 +1741,9 @@
       "Genelgeyle",
       "Yönetmelikle"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 67",
+    "aciklama": "Askerî veya sivil sağlık hizmet sunucularınca düzenlenen sağlık raporları sonucunda yapılacak işlemler yönetmelikle belirlenir."
   },
   {
     "q": "Sağlık raporları ve diğer sağlık kayıtları nerede muhafaza edilir?",
@@ -1607,7 +1753,9 @@
       "Yalnızca askerî hastane arşivlerinde",
       "Personel ve sağlık bilgi sistemleri ile özlük dosyalarında"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 67",
+    "aciklama": "Sağlık raporları ve diğer sağlık kayıtları personel ve sağlık bilgi sistemleri ile özlük dosyalarında muhafaza edilir."
   },
   {
     "q": "Yurt içinde tedavisi mümkün olmayan personelin yurt dışına gönderilmesinde hangi kurulun raporu aranır?",
@@ -1617,7 +1765,9 @@
       "Askerî hastane başhekimlik kurulu raporu",
       "Sağlık Bakanlığı Yüksek Sağlık Kurulu raporu"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 68/a",
+    "aciklama": "Yurt içinde tedavisi mümkün olmayan personelin yurt dışına gönderilmesi için Gülhane Askerî Tıp Akademisi Profesörler Kurulu raporu aranır."
   },
   {
     "q": "Yurt dışına tedavi için gönderilmede düzenlenen raporun geçerli olması hangi makamın onayına bağlıdır?",
@@ -1627,7 +1777,9 @@
       "Milli Savunma Bakanlığı veya İçişleri Bakanlığının onayına",
       "Kuvvet komutanlıklarının onayına"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 68/a",
+    "aciklama": "Profesörler Kurulu raporu, Millî Savunma Bakanlığı veya İçişleri Bakanlığının onayı ile tekemmül eder (tamamlanır)."
   },
   {
     "q": "Yurt içinde tedavisi mümkün olmadığı için yurt dışına gönderilen personelle birlikte aşağıdakilerden hangisi yararlanamaz?",
@@ -1637,7 +1789,9 @@
       "Bakmakla yükümlü olduğu ana ve babası",
       "Personelin eşi"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 68/a",
+    "aciklama": "Tedavi için yurt dışına gönderilen personelle birlikte eşi, bakmakla yükümlü olduğu ana ve babası ile aile yardımına müstehak çocukları da yararlanır. Kardeşler bu sayımda yer almaz."
   },
   {
     "q": "Yurt dışına görev veya eğitim için gönderilen subay, askerî memur ve astsubayların muayene ve tedavi masrafları hangi belgelere dayanılarak ödenir?",
@@ -1647,7 +1801,9 @@
       "Askerî ataşelikçe verilen harcırah belgesine",
       "Sağlık kuruluşlarından alınan ve askerî ataşelikler veya konsolosluklarca tasdik edilen faturalara"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 68/b",
+    "aciklama": "Yurt dışına görev, tahsil, kurs gibi amaçlarla gönderilenlerin muayene ve tedavi masrafları, sağlık kuruluşlarından alınan ve askerî ataşelikler veya konsolosluklarca tasdik edilen faturalara dayanılarak ödenir."
   },
   {
     "q": "Yurt dışında sürekli veya geçici görevde bulunan personelin ayakta veya meskende tedavisinde kullanılan ilaç bedellerinin yüzde kaçı hasta tarafından ödenir?",
@@ -1657,7 +1813,9 @@
       "%30",
       "%25"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 68/b",
+    "aciklama": "Ayakta veya meskende yapılan tedavilerde kullanılan ilaç bedellerinin %20'si hasta tarafından ödenir. Uzun süreli tedavi gerektiren bazı hastalıklar (tüberküloz, kanser, kronik böbrek gibi) bu katılımın dışındadır."
   },
   {
     "q": "İlaç bedellerine katılma yükümlülüğü aşağıdakilerden hangisinde uygulanmaz?",
@@ -1667,7 +1825,9 @@
       "Tatbikat ve manevralarda personelin aile bireylerine",
       "Barışta görev nedeniyle yurt dışındaki personelin eşine"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 68/b",
+    "aciklama": "İlaç bedeline katılma, tatbikat ve manevralarda askerî personele; savaş hâlinde ise askerî personele ve sağlık karnesi alma hakkına sahip aile fertlerine uygulanmaz. Aile bireyleri için muafiyet yalnızca savaş hâli için geçerlidir."
   },
   {
     "q": "Dış memleketlerdeki tedavi süresi en çok ne kadardır?",
@@ -1677,7 +1837,9 @@
       "İki yıl",
       "Altı ay"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 68/c",
+    "aciklama": "Dış memleketlerdeki tedavi süresi iki yılı geçemez; bu süre uzatılmaz."
   },
   {
     "q": "Dış memleketlerdeki tedavi süresi altı ayı geçerse aşağıdakilerden hangisi yapılır?",
@@ -1687,7 +1849,9 @@
       "Yeni bir Gülhane Askerî Tıp Akademisi raporu alınması zorunludur",
       "Tedavi derhâl sonlandırılır ve personel yurda döndürülür"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 68/c",
+    "aciklama": "Tedavi süresi altı ayı geçerse yabancı sağlık kurumundan alınan, tedavinin devamının zorunlu olduğunu gösteren rapor dış temsilciliklere gönderilir. Bu işlem müteakip altı ayda bir tekrarlanır."
   },
   {
     "q": "Dış memleketlerdeki tedavi sırasında, raporda gösterilen hastalık dışındaki bir hastalık için yapılan tedavinin masrafı için aşağıdakilerden hangisi doğrudur?",
@@ -1697,7 +1861,9 @@
       "Ancak komutan onayıyla ödenir",
       "Her durumda ödenir"
     ],
-    "answer": 1
+    "answer": 1,
+    "madde": "İç Hizmet Kanunu Madde 68/c",
+    "aciklama": "Acil hâller dışında, raporda gösterilen hastalıktan başka bir hastalık için yapılan tedavinin masrafı ödenmez."
   },
   {
     "q": "Yabancı devletlerin silahlı kuvvetler mensuplarının sağlık hizmetlerinden yararlandırılması neye göre yapılır?",
@@ -1707,7 +1873,9 @@
       "Uluslararası antlaşmalar ile taraflar arasındaki ikili anlaşmalardaki hükümlere göre",
       "Yalnızca Sağlık Bakanlığı genelgelerine göre"
     ],
-    "answer": 2
+    "answer": 2,
+    "madde": "İç Hizmet Kanunu Madde 70",
+    "aciklama": "Yabancı devletlerin silahlı kuvvetler mensupları ve bakmakla yükümlü oldukları kişiler, 5510 sayılı Kanun hükümleri saklı kalmak kaydıyla, uluslararası antlaşmalar ile ikili anlaşmalardaki hükümler doğrultusunda sağlık hizmetlerinden yararlandırılır."
   },
   {
     "q": "Kıta, karargâh ve askerî kurumlarda hangi gıdalar tüketime sunulur?",
@@ -1717,7 +1885,9 @@
       "Yalnızca ordu pazarlarından alınan gıdalar",
       "Muayenesi yapılarak temin edilen güvenilir gıdalar"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 70/B",
+    "aciklama": "Kıta, karargâh ve askerî kurumlarda sağlığa uygun ve temiz içme ve kullanma suları ile muayenesi yapılarak temin edilen güvenilir gıda maddeleri tüketime sunulur."
   },
   {
     "q": "Gıda ve su güvenliği tedbirleri ile kontrol, denetim ve laboratuvar faaliyetlerine ilişkin usul ve esaslar nasıl belirlenir?",
@@ -1727,7 +1897,9 @@
       "Genelgeyle",
       "Talimatnameyle"
     ],
-    "answer": 0
+    "answer": 0,
+    "madde": "İç Hizmet Kanunu Madde 70/B",
+    "aciklama": "Gıda ve su güvenliği tedbirleri, kontrol, denetim ve laboratuvar faaliyetlerine ilişkin usul ve esaslar yönetmelik ile belirlenir."
   },
   {
     "q": "Emir verme ve emirlerin yerine getirilmesine ilişkin aşağıdakilerden hangisi yanlıştır?",
@@ -1737,7 +1909,9 @@
       "Her üst, disipline aykırı gördüğü duruma müdahale etmekle görevlidir",
       "Müstacel hâllerde dahi silsile atlanarak emir verilemez"
     ],
-    "answer": 3
+    "answer": 3,
+    "madde": "İç Hizmet Kanunu Madde 21",
+    "aciklama": "D yanlıştır: Madde 21'e göre müstacel ve zaruri hâllerde silsileye uyulmadan da emir verilebilir. A (Md. 21), B (Md. 22) ve C (Md. 24) kanuna uygundur."
   },
   {
     "q": "Aşağıdaki süre–konu eşleştirmelerinden hangisi yanlıştır?",
