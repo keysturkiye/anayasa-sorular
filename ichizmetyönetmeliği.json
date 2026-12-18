@@ -1,5 +1,1475 @@
 [
 {
+    "q": "Subay, astsubay, uzman erbaş ile sözleşmeli erbaş ve erler hakkında verilebilecek disiplin cezalarının hafiften ağıra doğru doğru sıralanışı aşağıdakilerden hangisidir?",
+    "options": [
+      "Uyarma, kınama, aylıktan kesme, hizmete kısmi süreli devam, oda hapsi, hizmet yerini terk etmeme, Silahlı Kuvvetlerden ayırma",
+      "Kınama, uyarma, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, Silahlı Kuvvetlerden ayırma",
+      "Uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, Silahlı Kuvvetlerden ayırma",
+      "Uyarma, kınama, hizmete kısmi süreli devam, hizmet yerini terk etmeme, aylıktan kesme, oda hapsi, Silahlı Kuvvetlerden ayırma"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdaki disiplin cezalarından hangisi yalnızca disiplin amirleri tarafından verilebilir?",
+    "options": [
+      "Hizmet yerini terk etmeme",
+      "Oda hapsi",
+      "Silahlı Kuvvetlerden ayırma",
+      "Aylıktan kesme"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hizmet yerini terk etmeme ve oda hapsi cezalarını kimler verir?",
+    "options": [
+      "Disiplin kurulları ve disiplin amirleri",
+      "Yalnızca disiplin kurulları",
+      "Yalnızca disiplin amirleri",
+      "Yüksek disiplin kurulları"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Silahlı Kuvvetlerden ayırma cezasını hangi merci verir?",
+    "options": [
+      "Disiplin amirleri",
+      "Yüksek disiplin kurulları",
+      "Disiplin kurulları",
+      "Üst disiplin amirleri"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Personele görevinin icrasında veya hâl ve hareketlerinde daha dikkatli olması gerektiğinin yazı ile bildirilmesi hangi cezadır?",
+    "options": [
+      "Hizmete kısmi süreli devam",
+      "Aylıktan kesme",
+      "Kınama",
+      "Uyarma"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Personele görevinin icrasında veya hâl ve hareketlerinde kusurlu olduğunun yazı ile bildirilmesi hangi cezadır?",
+    "options": [
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Hizmet yerini terk etmeme",
+      "Uyarma"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hizmete kısmi süreli devam cezasında personele mesai sonrasında günde en fazla kaç saat hizmet yaptırılır?",
+    "options": [
+      "İki saat ve her hâlde saat 22.00’yi geçmeyecek şekilde",
+      "Üç saat ve her hâlde saat 24.00’ü geçmeyecek şekilde",
+      "Beş saat ve her hâlde saat 01.00’i geçmeyecek şekilde",
+      "Dört saat ve her hâlde saat 24.00’ü geçmeyecek şekilde"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmete kısmi süreli devam cezası hangi günlerde ve nasıl yerine getirilir?",
+    "options": [
+      "Yalnızca hafta sonlarında yerine getirilir",
+      "Mesai içinde yerine getirilir ve personel izinli sayılır",
+      "Tatil günleri dışında yerine getirilir ve personel hizmette sayılır",
+      "Tatil günlerinde de yerine getirilir ve personel hizmette sayılmaz"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Hizmete kısmi süreli devam cezasının yerine getirilme şekline ilişkin hususları kim tebliğ eder?",
+    "options": [
+      "Disiplin kurulu başkanı",
+      "Üst disiplin amiri",
+      "Cezayı veren disiplin amiri",
+      "Disiplin subayı"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aylıktan kesme cezasında kesinti hangi tutar üzerinden yapılır?",
+    "options": [
+      "Sosyal güvenlik mevzuatına göre hesaplanan prime esas kazanç tutarı",
+      "Ödenen tüm ek ödemeler dahil toplam tutar",
+      "Yalnızca brüt maaş tutarı",
+      "Yalnızca net aylık tutarı"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aylıktan kesme cezası nasıl yerine getirilir?",
+    "options": [
+      "Personelin kendi eliyle ödemesi suretiyle",
+      "Kuruşlar dikkate alınarak ve yarı yarıya",
+      "Disiplin amirinin hesabına yatırılarak",
+      "Aylığı tahakkuk ettiren birimce personelin aylığından kesilmek suretiyle ve tam lira üzerinden"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hizmet yerini terk etmeme cezası nasıl yerine getirilir?",
+    "options": [
+      "Personelin hapis odasında tutulmasıyla",
+      "Personelin mesai bitiminden sonra görev yaptığı yerden ayrılmayıp hizmetine devam etmesiyle",
+      "Personelin günlük hizmetten uzaklaştırılmasıyla",
+      "Personelin hafta sonu tatilinden yararlandırılmamasıyla"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin kurulları hizmet yerini terk etmeme cezasını kaç güne kadar verebilir?",
+    "options": [
+      "Dört ila on gün",
+      "Bir ila üç gün",
+      "İki ila beş gün",
+      "On ila otuz gün"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hizmet yerini terk etmeme cezasının yerine getirilmesi sırasında ziyaretçi kabulü için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Hiçbir şekilde ziyaretçi kabul edilemez",
+      "Hizmete ilişkin hâller hariç, günde toplam bir saati geçmemek üzere ziyaretçi kabul edilebilir",
+      "Yalnızca hafta sonları ziyaretçi kabul edilebilir",
+      "Günde üç saate kadar ziyaretçi kabul edilebilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmet yerini terk etmeme cezası verilen personel için aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      "Tatil günlerinde de ceza kesintisiz sürer",
+      "Evinde cezasını geçirir",
+      "Uygun bir yatma yeri tahsis edilir ve tatil günlerinde cezanın yerine getirilmesine ara verilir",
+      "Hapis odasına konulur"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Oda hapsi cezası alan personel için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Emir vermeye devam eder",
+      "Nöbet hizmetlerini yürütür",
+      "Genel hizmet yapmaya devam eder",
+      "Cezanın yerine getirilmesi süresince emir veremez ve genel hizmet yapamaz"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hapis odalarının kapısında ne bulundurulur?",
+    "options": [
+      "Tutanak defteri",
+      "Nöbetçi",
+      "Kilitli güvenlik kapısı",
+      "Devriye"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Seferberlik ve savaş zamanında oda hapsi cezası, disiplin kurulları tarafından hangi hâllerde ve kaç gün verilebilir?",
+    "options": [
+      "Tüm disiplinsizliklerde on beş günden kırk güne kadar",
+      "Hizmet yerini terk etmeme cezasını gerektiren disiplinsizliklerde bir günden on güne kadar",
+      "Hizmet yerini terk etmeme cezasını gerektiren disiplinsizliklerde on günden otuz güne kadar",
+      "Aylıktan kesme cezasını gerektiren disiplinsizliklerde on günden otuz güne kadar"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Seferberlik ve savaş zamanında, Kanunda belirlenmiş tüm disiplinsizlik hâllerinde oda hapsini kim verebilir?",
+    "options": [
+      "Disiplin amirleri, çizelgeye göre",
+      "Yalnızca üst disiplin amirleri",
+      "Yalnızca yüksek disiplin kurulları",
+      "Yalnızca disiplin kurulları"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Barış zamanında Türk karasuları dışındaki gemilerde görev yapan personele oda hapsini kim verebilir?",
+    "options": [
+      "Garnizon komutanı",
+      "Disiplin kurulu",
+      "Kuvvet komutanı",
+      "Gemi komutanı"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Silahlı Kuvvetlerden ayırma cezası, personelin tabi olduğu mevzuat hükümlerine göre ne sonucu doğurur?",
+    "options": [
+      "Yalnızca bir yıl görevden uzaklaştırma",
+      "Silahlı Kuvvetlerden ilişiğin kesilmesi veya durumuna göre sözleşmenin feshi",
+      "Yalnızca yer değişikliği",
+      "Yalnızca rütbenin geri alınması"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Ayırma cezası alanlar hangi hâller dışında Silahlı Kuvvetlerde herhangi bir görev alamaz?",
+    "options": [
+      "Doğal afetler",
+      "Olağanüstü hâl",
+      "Hiçbir hâlde istisna yoktur",
+      "Seferberlik ve savaş hâlleri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yükümlülük veya sözleşme süresi bitmeden ayırma cezası alan personel, kalan süre boyunca MSB ve TSK adına aldığı eğitimler sonucunda elde ettiği belgelerle ilgili ne yapamaz?",
+    "options": [
+      "Bunlara bağlı olarak herhangi bir meslek icra edemez",
+      "Hiçbir belgesini saklayamaz",
+      "Başka bir eğitim alamaz",
+      "Yalnızca askerî okullara girmesi yasaktır"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Silahlı Kuvvetlerden ayırma cezası kimlerce oluşturulacak kurullarca verilir?",
+    "options": [
+      "Yalnızca askerî mahkemelerce",
+      "Yalnızca garnizon komutanlıklarında oluşturulacak kurullarca",
+      "Milli Savunma Bakanlığı ve kuvvet komutanlıklarında oluşturulacak yüksek disiplin kurullarınca",
+      "Yalnızca Genelkurmay Başkanlığında oluşturulacak kurulca"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Yüksek disiplin kurulu kararları kimin onayı ile yerine getirilir?",
+    "options": [
+      "Yalnızca Genelkurmay Başkanı",
+      "Yalnızca Cumhurbaşkanı",
+      "İlgisine göre Milli Savunma Bakanı veya ilgili kuvvet komutanı",
+      "Yalnızca garnizon komutanı"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "General ve amiraller hakkındaki ayırma cezası kararları kimin onayı ile yerine getirilir?",
+    "options": [
+      "Genelkurmay Başkanının",
+      "Milli Savunma Bakanının",
+      "Kuvvet komutanının",
+      "Cumhurbaşkanının"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "General ve amiraller hakkında ayırma cezasını hangi kurul verir?",
+    "options": [
+      "Milli Savunma Bakanlığı Yüksek Disiplin Kurulu",
+      "Kuvvet komutanlığı yüksek disiplin kurulu",
+      "Genelkurmay Başkanlığı Yüksek Disiplin Kurulu",
+      "Askerî Yüksek İdare Mahkemesi"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Silahlı Kuvvetlerden ayırma cezası, aşağıdakilerden hangisi üzerine yüksek disiplin kurulunca verilebilir?",
+    "options": [
+      "Yalnızca askerî savcının talebi üzerine",
+      "Disiplin amirlerinden en az ikisinin teklifi üzerine veya resen",
+      "Yalnızca personelin talebi üzerine",
+      "Yalnızca bir disiplin amirinin teklifi üzerine"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Milli Savunma Bakanının yaptırdığı disiplin soruşturması sonucu ayırma cezası verilmesine kanaat getirdiği personelin dosyası ne yapılır?",
+    "options": [
+      "Önce disiplin kuruluna gönderilir",
+      "Önce disiplin amirine gönderilir",
+      "Karar verilmek üzere doğrudan yetkili yüksek disiplin kuruluna sevk edilir",
+      "Askerî savcılığa gönderilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kuvvet komutanlıklarında teşkil edilecek yüksek disiplin kurullarının başkanı kimdir?",
+    "options": [
+      "Kurmay başkanı",
+      "Kuvvet komutanı",
+      "Hukuk hizmetleri başkanı",
+      "Personel başkanı"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Milli Savunma Bakanlığı merkez ve taşra teşkilatında görevli personel hakkında karar veren Milli Savunma Bakanlığı Yüksek Disiplin Kurulunun başkanı kimdir?",
+    "options": [
+      "Milli Savunma Bakanı",
+      "Personel Genel Müdürü",
+      "Hukuk Hizmetleri Genel Müdürü",
+      "Bakan Yardımcısı"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "General ve amiraller hakkında karar veren yüksek disiplin kurulunun başkanı kimdir?",
+    "options": [
+      "Genelkurmay Başkanı",
+      "Milli Savunma Bakanı",
+      "Kuvvet Komutanı",
+      "Bakan Yardımcısı"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Yüksek disiplin kurullarında kararlar nasıl alınır?",
+    "options": [
+      "Oy çokluğu ile",
+      "Oy birliği ile",
+      "Üyelerin salt çoğunluğunun onayı ile",
+      "Başkanın oyu ile"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Yüksek disiplin kurullarında oylar dağılırsa ne yapılır?",
+    "options": [
+      "Karar ertelenir",
+      "Başkanın oyu üstün sayılır",
+      "Hakkında tahkikat yapılanın en çok aleyhinde olan oy, çoğunluk elde edilinceye kadar kendisine daha yakın olan oya tabi olur",
+      "Kıdemli üyenin oyu esas alınır"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Silahlı Kuvvetlerden ayırma cezası sürecinde savunma kimden alınır?",
+    "options": [
+      "Yalnızca personelin amirinden",
+      "Yalnızca tanıklardan",
+      "Yalnızca savcılıktan",
+      "Süreci başlatan disiplin amirince veya yetkili komutanlıklar vasıtasıyla yüksek disiplin kurullarınca hakkında karar verilecek personelden"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hangi hâllerde ayırma cezasında savunma alınmaz?",
+    "options": [
+      "Disiplinsizliğin ağır olması hâlinde",
+      "Firar ve izin tecavüzü gibi ilgilinin bulunamaması nedeniyle savunma almayı imkânsız kılan zorunlu hâllerde",
+      "Personelin savunma vermeyi reddetmesi hâlinde",
+      "Personelin yabancı uyruklu olması hâlinde"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Ayırma cezası alan yedek subaylar ve yedek astsubaylar kalan askerlik hizmetlerini hangi rütbe ile tamamlar?",
+    "options": [
+      "Er rütbesi ile",
+      "Astsubay rütbesi ile",
+      "Onbaşı rütbesi ile",
+      "Çavuş rütbesi ile"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Ayırma cezasını gerektiren disiplinsizliği işlemiş ve sonradan Silahlı Kuvvetlerle ilişiği kesilmiş olanlar bakımından aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Hiçbir ceza verilemez",
+      "Yalnızca uyarma cezası verilir",
+      "Zamanaşımı süresi dolmadan önce ayırma cezası verilir",
+      "İlişik kesilmekle fiil cezasız kalır"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aşağıdakilerden hangisinde ceza bir derece ağır verilir?",
+    "options": [
+      "Altı ay içinde aynı disiplinsizlikten disiplin cezası alınmış olması",
+      "Disiplinsizliğin işlendiği tarihten geriye doğru iki yıl içinde aynı disiplinsizlikten disiplin cezası alınmış olması",
+      "On yıl içinde herhangi bir disiplin cezası alınmış olması",
+      "Üç yıl içinde aynı disiplinsizlikten disiplin cezası alınmış olması"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Bir yıl içinde aynı derece cezayı gerektiren başka disiplinsizliklerden dolayı kaç defa ceza alınması hâlinde bir derece ağır ceza verilir?",
+    "options": [
+      "Dört defa",
+      "Üç defa",
+      "Bir defa",
+      "İki defa"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Cezanın ağırlaştırılması hükmü hangi ceza için uygulanmaz?",
+    "options": [
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma cezası",
+      "Oda hapsi",
+      "Aylıktan kesme"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin amirleri hangi hususları göz önüne alarak bir derece hafif ceza uygulayabilir?",
+    "options": [
+      "Personelin olumlu hizmet, sicil ve disiplin safahatı ile eylemin niteliğini",
+      "Yalnızca disiplinsizliğin zamanını",
+      "Yalnızca personelin ailevi durumunu",
+      "Yalnızca personelin rütbesini"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hangi cezaları gerektiren disiplinsizliklerden dolayı disiplin amirleri personeline ceza vermeyebilir?",
+    "options": [
+      "Uyarma ve kınama",
+      "Aylıktan kesme ve oda hapsi",
+      "Hizmet yerini terk etmeme ve aylıktan kesme",
+      "Uyarma, kınama ve hizmete kısmi süreli devam"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Maiyetinden birinin hizmet yerini terk etmeme cezasını gerektiren disiplinsizliğini tespit eden disiplin amiri ne yapabilir?",
+    "options": [
+      "Yalnızca disiplin kuruluna sevk edebilir",
+      "Yalnızca ceza verebilir",
+      "Yetkisi dâhilinde ceza verebilir ya da personeli disiplin kuruluna sevk edebilir",
+      "Yalnızca üst amire bildirir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Barış zamanında karasuları dışındaki gemilerde hizmet yerini terk etmeme cezasını gerektiren disiplinsizlik yapan personele gemi komutanı ne verebilir?",
+    "options": [
+      "Silahlı Kuvvetlerden ayırma",
+      "Hizmet yerini terk etmeme cezası yerine çizelgeye uygun oda hapsi",
+      "Hizmete kısmi süreli devam",
+      "Aylıktan kesme"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Usulüne uygun verilmiş bir emir üzerine emrin uygun olmadığı, yanlış verildiği, yapılamayacağı gibi gerekçelerle amiri alenen eleştirmek veya amire itirazda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Emri mütalaa etmek",
+      "Emre itaatsizlik",
+      "Amire saygısızlık",
+      "Askerî silsileyi bozmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Amir tarafından karar verilene kadar astın fikrini savunması veya emrin kanunsuz olduğu kanaatini belirtmek için amire yaptığı itiraz hakkında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Emre itaatsizlik sayılır",
+      "Uyarma cezası gerektirir",
+      "Bu kapsamda disiplinsizlik teşkil etmez",
+      "Kınama cezası gerektirir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Görevdeyken, yetkili makamlarca izin verilen durumlar dışında görevle veya askerî hizmetle ilgisi olmayan işlerle uğraşmak hangi disiplinsizliktir?",
+    "options": [
+      "Zamana riayet etmemek",
+      "Hizmetle ilgisi olmayan emir vermek",
+      "İsraf etmek",
+      "Görevde kayıtsızlık"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Hizmet dışında, bilinen ve tanınan amir veya üstlere karşı saygısızlık teşkil edebilecek fiillerde bulunmak hangi cezayı gerektirir?",
+    "options": [
+      "Uyarma",
+      "Aylıktan kesme",
+      "Kınama",
+      "Hizmete kısmi süreli devam"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Özürsüz veya izinsiz olarak mesaiye geç gelmek veya erken ayrılmak hangi disiplinsizlik türüdür?",
+    "options": [
+      "Kısa süreli kaçmak",
+      "Görev yerini izinsiz terk etmek",
+      "Mesai çizelgesine uymamak",
+      "Zamana riayet etmemek"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kılık ve kıyafet ile ilgili olarak nizamlarda ve önceden belirlenmiş kurallara riayet etmemek hangi disiplinsizliktir?",
+    "options": [
+      "Uygunsuz davranışlarda bulunmak",
+      "Kişisel ve çevre temizliğine dikkat etmemek",
+      "Askerî nezaket kurallarına uymamak",
+      "Kılık ve kıyafeti bozuk olmak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Türkiye Büyük Millet Meclisine yapılan müracaatlar hariç, kanun ve nizamlarla belirlenmiş usul ve kurallara riayet etmeden müracaat veya şikâyette bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Askerî silsileyi bozarak hareket etmek",
+      "Usulsüz müracaat veya şikâyette bulunmak",
+      "Başkalarını kötülemek",
+      "Sorumluluktan kaçmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Yetkili makamlarca belirlenmiş tasarruf tedbirlerine riayet etmemek veya kamu kaynağının harcanmasında makul özeni göstermemek hangi disiplinsizliktir?",
+    "options": [
+      "Askerî eşyayı uygun kullanmamak",
+      "İsraf etmek",
+      "Zamana riayet etmemek",
+      "Görevde kayıtsızlık"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aynı rütbe veya kıdemde bulunulan ya da amir-maiyet ilişkisi içinde olunmayan kişilere söz ve hareketlerle sataşmak veya kötü muamelede bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Saygısız davranmak",
+      "Küfürlü konuşmak",
+      "Amire nezaketsizlik",
+      "Ayrımcılık yapmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Amirleri, üstleri veya çalışma arkadaşları hakkında onların bulunmadığı ortamlarda kötüleyici sözler söylemek hangi disiplinsizliktir?",
+    "options": [
+      "Hizmet haricinde yalan söylemek",
+      "Hoşnutsuzluk yaratmak",
+      "Başkalarını kötülemek",
+      "Saygısız davranmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Amir veya üstü tarafından denetim ve gözetim sorumluluğu kapsamında sorulan sorulara kasten doğru yanıt vermemek hangi disiplinsizliktir?",
+    "options": [
+      "Ketum davranmamak",
+      "Hizmetle ilgisi olmayan emir vermek",
+      "Yalan söylemek",
+      "Hizmet haricinde yalan söylemek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Belirli zamanda yapılması gereken faaliyetlerde özürsüz olarak geç kalmak hangi disiplinsizliktir?",
+    "options": [
+      "Kısa süreli kaçmak",
+      "Görevde kayıtsızlık",
+      "Zamana riayet etmemek",
+      "Mesai çizelgesine uymamak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mesai dışında sivil veya üniformalı olarak aşırı alkol alarak kişisel veya kurumsal imaj kaybı oluşturacak olumsuz davranışlarda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Sarhoşluk",
+      "Mesai dışında aşırı alkol kullanımı",
+      "Ahlaki zayıflık",
+      "Uygunsuz davranışlarda bulunmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Verilmiş bir emrin icrası veya sonuçları hakkında emri verene bilgi vererek müteakip emirlerini almamak hangi disiplinsizliktir?",
+    "options": [
+      "Görevde kayıtsızlık",
+      "Sorumluluktan kaçmak",
+      "Emre itaatsizlik",
+      "Görev dönüşü tekmil vermemek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Görevini etkin yapabilmesini sağlayacak bilgi ve görgünün kazanılmasında gereken gayreti göstermemek hangi disiplinsizliktir?",
+    "options": [
+      "Kendini geliştirmede yetersiz kalmak",
+      "Görevde kayıtsızlık",
+      "Sorumluluktan kaçmak",
+      "İsraf etmek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdakilerden hangisi uyarma cezasını gerektiren disiplinsizliklerden biri değildir?",
+    "options": [
+      "Askerî nezaket kurallarına uymamak",
+      "Küfürlü konuşmak",
+      "Kişisel ve çevre temizliğine dikkat etmemek",
+      "Selamlama yapmamak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmette veya hizmete ilişkin hâllerde amir veya üste karşı saygısızlık teşkil edecek nitelikte olmayan ancak askerî nezaket, protokol ve terbiye kurallarına aykırı fiillerde bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Amir veya üste nezaketsizlik",
+      "Üste saygısızlık",
+      "Amire saygısızlık",
+      "Uygun olmayan hitaplarda bulunmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Önceden ilan veya tebliğ edilmiş mesleki etik davranış kurallarına aykırı tavır ve davranışlarda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Askerî nezaket kurallarına uymamak",
+      "Ahlaki zayıflık",
+      "Meslek etiğine aykırı davranışta bulunmak",
+      "Uygunsuz davranışlarda bulunmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Aynı rütbe veya kıdemdeki arkadaşlarına ya da astlarına karşı terbiye ve adaba uygun olmayan sözlerle konuşmak hangi disiplinsizliktir?",
+    "options": [
+      "Saygısız davranmak",
+      "Hoşnutsuzluk yaratmak",
+      "Başkalarını kötülemek",
+      "Küfürlü konuşmak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Müsaade edilmediği hâlde veya durumun gerektirdiği hâller haricinde bir talebini askerî silsileye riayet etmeyerek doğrudan daha üst amirlerine iletmek hangi disiplinsizliktir?",
+    "options": [
+      "Usulsüz müracaat veya şikâyette bulunmak",
+      "Sorumluluktan kaçmak",
+      "Emri mütalaa etmek",
+      "Askerî silsileyi bozarak hareket etmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Çevresindekilere nizamlar, emirler ve askerî teamüller ile belirlenmiş hitap şekilleri haricinde hitaplarda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Uygun olmayan hitaplarda bulunmak",
+      "Saygısız davranmak",
+      "Küfürlü konuşmak",
+      "Amir veya üste nezaketsizlik"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Kanun ve nizamlar ile kendisine tevdi edilmiş görevlerin gerektirdiği sorumluluğu üstlenmekten imtina ettiğini gösterecek tavır ve davranışlarda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Görevde kayıtsızlık",
+      "Sorumluluktan kaçmak",
+      "Emre itaatsizlik",
+      "Kendini geliştirmede yetersiz kalmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmete tahsisli bir askerî eşyayı düzgün ve talimatlara uygun kullanmayarak zarar görmesine veya aşırı yıpranmasına sebebiyet vermek hangi disiplinsizliktir?",
+    "options": [
+      "İsraf etmek",
+      "Hizmete mahsus eşyaya zarar vermek",
+      "Askerî eşyayı uygun kullanmamak",
+      "Görevde kayıtsızlık"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Sağlığın korunması veya salgın ve bulaşıcı hastalıkların önlenmesi için yürürlüğe konulmuş tedbirlere uymamak hangi cezayı gerektirir?",
+    "options": [
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Uyarma",
+      "Aylıktan kesme"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hizmette veya hizmete ilişkin hâllerde üste gösterilmesi gereken saygıyı kasıtlı olarak göstermemek hangi disiplinsizliktir?",
+    "options": [
+      "Saygısız davranmak",
+      "Üste saygısızlık",
+      "Amir veya üste nezaketsizlik",
+      "Amire saygısızlık"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kıtasından veya görev yerinden yirmi dört saati geçmeyecek şekilde kaçmak veya kabul edilebilir bir mazereti olmaksızın mesaiye bir tam mesai günü gelmemek hangi disiplinsizliktir?",
+    "options": [
+      "Uzun süreli firar etmek",
+      "Kısa süreli kaçmak",
+      "İzin süresini geçirmek",
+      "Görev yerini izinsiz terk etmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Bazı isteklerini yerine getirmek, görev veya sorumluluktan kaçmak gibi amaçlarla hastalığını abartmak veya olmadığı hâlde rahatsızlığı varmış gibi göstererek günlük mesainin bir kısmına katılmamak hangi disiplinsizliktir?",
+    "options": [
+      "Hoşnutsuzluk yaratmak",
+      "Görevde kayıtsızlık",
+      "Temaruz",
+      "Sorumluluktan kaçmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Türk Silahlı Kuvvetlerine ve temsil ettiği makam, rütbe veya statünün onur ve vakarına uygun olmayan fiillerde bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Meslek etiğine aykırı davranışta bulunmak",
+      "Uygunsuz davranışlarda bulunmak",
+      "Hizmete engel davranışlarda bulunmak",
+      "Ahlaki zayıflık"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Görevi ile ilgili gizli olmayan ancak açıklanmaması gereken bir bilgiyi yetkisiz kişilerin öğrenebileceği şekilde açıklamak hangi disiplinsizliktir?",
+    "options": [
+      "Ketum davranmamak",
+      "Askerî kimliğini izinsiz açıklamak",
+      "Gizli bilgileri açıklamak",
+      "Başkalarını kötülemek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hizmette veya hizmete ilişkin hâllerde amire gösterilmesi gereken saygıyı kasıtlı olarak göstermemek veya amirin ikaz, tenkit ya da muahezeyi saygı ile kabul etmemek hangi disiplinsizliktir?",
+    "options": [
+      "Hizmet dışında amire saygısızlık",
+      "Üste saygısızlık",
+      "Amire saygısızlık",
+      "Amir veya üste nezaketsizlik"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî hizmete ilişkin veya görevle ilgili konularda amirlere ya da bilgi vermekle yükümlü olduğu kişi ve makamlara kasıtlı olarak gerçeğe aykırı beyanda bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Ketum davranmamak",
+      "Emri mütalaa etmek",
+      "Hizmet haricinde yalan söylemek",
+      "Yalan söylemek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Maiyetine hizmetle ilgisi olmayan emir vermek hangi cezayı gerektirir?",
+    "options": [
+      "Hizmete kısmi süreli devam",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Kınama"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Astlarının ve emri altındakilerin denetim, kontrol ve gözetiminde ihmal göstermek hangi disiplinsizliktir?",
+    "options": [
+      "Maiyetinin gözetiminde ihmal göstermek",
+      "Asta kötü muamele yapmak",
+      "Maiyetinin disiplinsizliği hakkında soruşturma yapmamak",
+      "Sorumluluktan kaçmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Görevdeyken dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep gibi sebeplerle ayrım yaparak işlem tesis etmek ve görev yerinde huzursuzluğa neden olmak hangi disiplinsizliktir?",
+    "options": [
+      "Tahrik",
+      "Hoşnutsuzluk yaratmak",
+      "Ayrımcılık yapmak",
+      "Saygısız davranmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Resmî üniforma ile genelev, kumarhane, meyhane, bar ve benzeri yerler ile garnizon komutanlıklarınca yasaklanmış diğer yerlere girmek hangi disiplinsizliktir?",
+    "options": [
+      "Yasaklanmış faaliyetlere katılmak",
+      "Ahlaki zayıflık",
+      "Kumar oynamak",
+      "Yasak edilen yerlere girmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Özlük hakları ile ilgili ya da başka bir kişisel menfaat temini için başkalarını aracı koyup öncelik ve ayrıcalık talep etmek hangi disiplinsizliktir?",
+    "options": [
+      "Kayırma talep etmek",
+      "Usulsüz müracaat",
+      "Hediye istemek veya borç almak",
+      "Maiyetinden hediye kabul etmek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Maiyetinde çalışan personel tarafından verilen ve makul seviyenin üstünde maddî değeri olan bir hediyeyi kişisel menfaat elde etmek amacıyla kabul etmek hangi disiplinsizliktir?",
+    "options": [
+      "Kayırma talep etmek",
+      "Yasak edilen malzemeyi bulundurmak",
+      "Maiyetinden hediye kabul etmek",
+      "Hediye istemek veya borç almak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mesai içerisinde veya hizmete ilişkin durumlarda siyasi içerikli konuşmalar yapmak hangi disiplinsizliktir?",
+    "options": [
+      "Yasaklanmış faaliyetlere katılmak",
+      "Hoşnutsuzluk yaratmak",
+      "İdeolojik veya siyasi amaçlı faaliyetlere karışmak",
+      "Hizmetteyken siyasi içerikli konuşmak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yetkili makamlarca yasaklanmış olan toplantı, gösteri, yürüyüş ve benzeri faaliyetlere iştirak etmek hangi disiplinsizliktir?",
+    "options": [
+      "İdeolojik veya siyasi amaçlı faaliyetlere karışmak",
+      "Yasaklanmış faaliyetlere katılmak",
+      "İzinsiz üyelik",
+      "Hizmetteyken siyasi içerikli konuşmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "İzinli olmadığı hâlde görev yaptığı garnizon hudutlarını terk etmek hangi disiplinsizliktir?",
+    "options": [
+      "Hizmet yerini terk etmek",
+      "Kısa süreli kaçmak",
+      "Görev yerini izinsiz terk etmek",
+      "İzinsiz olarak garnizonu terk etmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "İzin, istirahat, hava değişimi, terhis gibi nedenlerle gidiş ve dönüşlerde terörle mücadele kapsamında emredilen yol güzergâhının dışına çıkmak veya planlamaya aykırı seyahat etmek hangi disiplinsizliktir?",
+    "options": [
+      "Kısa süreli kaçmak",
+      "Emre itaatsizlik",
+      "Ulaşım güvenliğini ihlal etmek",
+      "İzinsiz olarak garnizonu terk etmek"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Kasıtlı olarak hizmete ilişkin bir emri tam yapmamak ya da değiştirerek veya sınırını aşmak suretiyle yapmak hangi disiplinsizliktir?",
+    "options": [
+      "Emre itaatsizlik",
+      "Sorumluluktan kaçmak",
+      "Emri mütalaa etmek",
+      "Hoşnutsuzluk yaratmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Kıtasından veya görev yerinden yedi günü aşmayacak ve bu süre içinde kendiliğinden gelecek şekilde kaçmak veya mesaiye gitmemek hangi disiplinsizliktir?",
+    "options": [
+      "Görev yerini izinsiz terk etmek",
+      "Kısa süreli kaçmak",
+      "İzin süresini geçirmek",
+      "Uzun süreli firar etmek"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "İzin, istirahat veya hava değişimi süresini yasal veya kabul edilebilir bir mazereti olmaksızın en fazla kaç gün geçirmek hâlinde ve bu süre içinde kendiliğinden gelmek şartıyla hizmet yerini terk etmeme cezası verilir?",
+    "options": [
+      "On günü aşmayacak şekilde",
+      "Üç günü aşmayacak şekilde",
+      "Yedi günü aşmayacak şekilde",
+      "Altı günü aşmayacak şekilde"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Harp malzemesini veya hizmete tahsis edilmiş bir askerî eşyayı kasıt, ihmal veya tedbirsizlik sonucu kaybetmek ya da hasara uğramasına sebebiyet vermek hangi disiplinsizliktir?",
+    "options": [
+      "Hizmete mahsus eşyaya zarar vermek",
+      "Sorumluluktan kaçmak",
+      "İsraf etmek",
+      "Askerî eşyayı uygun kullanmamak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Maiyetinden veya astlarından hediye istemek ya da her ne şekilde olursa olsun borç almak hangi disiplinsizliktir?",
+    "options": [
+      "Kayırma talep etmek",
+      "Hediye istemek veya borç almak",
+      "Aşırı borçlanmak",
+      "Maiyetinden hediye kabul etmek"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Maiyeti tarafından işlenen bir disiplinsizliği öğrenmesine rağmen kasten disiplin soruşturması yapmayarak disiplinsizliği örtbas etmek hangi disiplinsizliktir?",
+    "options": [
+      "Maiyetinin gözetiminde ihmal göstermek",
+      "Sorumluluktan kaçmak",
+      "Maiyetinin disiplinsizliği hakkında soruşturma yapmamak",
+      "Disiplin cezasının yerine getirilmesine karşı gelmek"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Astına askerî usul ve kurallar dışında kötü davranmak, eziyet amacıyla hizmetini lüzumsuz yere güçleştirmek veya başkalarının kötü muamelesine müsamaha göstermek hangi disiplinsizliktir?",
+    "options": [
+      "Hoşnutsuzluk yaratmak",
+      "Asta kötü muamele yapmak",
+      "Maiyetinin gözetiminde ihmal göstermek",
+      "Saygısız davranmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Maddî bir zarar doğmasına sebebiyet vermeyecek şekilde nöbet yerini terk etmek veya nöbet talimatındaki kurallara aykırı hareket etmek hangi disiplinsizliktir?",
+    "options": [
+      "Emre itaatsizlik",
+      "Görevde kayıtsızlık",
+      "Hizmete mahsus eşyaya zarar vermek",
+      "Nöbet talimatına aykırı hareket etmek"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Çalıştığı mesai ortamında söz veya fiilleri ile hizmetin yerine getirilmesini olumsuz yönde etkilemek hangi disiplinsizliktir?",
+    "options": [
+      "Hoşnutsuzluk yaratmak",
+      "Ayrımcılık yapmak",
+      "Tahrik",
+      "Başkalarını kötülemek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Asker kişileri amirlerine veya üstlerine karşı itaatsizliğe, saygısızlığa, mukavemet göstermeye veya müessir fiil işlemeye tahrik veya teşvik etmek hangi disiplinsizliktir?",
+    "options": [
+      "Emre itaatsizlik",
+      "Hoşnutsuzluk yaratmak",
+      "Tahrik",
+      "Ayrımcılık yapmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Tıbbî raporla ispatlanmak veya gizlenemeyecek derecede olmak şartıyla göreve sarhoş gelmek veya görevdeyken alkollü içki içmek hangi disiplinsizliktir?",
+    "options": [
+      "Mesai dışında aşırı alkol kullanımı",
+      "Ahlaki zayıflık",
+      "Sarhoşluk",
+      "Uygunsuz davranışlarda bulunmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî mahâl içinde kumar oynamak hangi cezayı gerektirir?",
+    "options": [
+      "Hizmete kısmi süreli devam",
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma",
+      "Aylıktan kesme"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kıta, karargâh ve kurumlarda ya da görev esnasında bulundurulması veya kullanılması emirle yasak edilen cep telefonu gibi cihazları bulundurmak veya kullanmak hangi disiplinsizliktir?",
+    "options": [
+      "Yasak edilen malzemeyi bulundurmak",
+      "Hizmete mahsus eşyaya zarar vermek",
+      "Emre itaatsizlik",
+      "Görevde kayıtsızlık"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Meslek kuruluşları, dernek ve vakıf üyelikleri ile spor kulüplerinin faal üyeliklerine izin almaksızın girmek hangi disiplinsizliktir?",
+    "options": [
+      "Yasak edilen yerlere girmek",
+      "Yasaklanmış faaliyetlere katılmak",
+      "İdeolojik veya siyasi amaçlı faaliyetlere karışmak",
+      "İzinsiz üyelik"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yetkili kişi veya organlarca verilen disiplin cezalarının, idari yaptırımların veya disiplinsizlik nedeniyle verilen görev ve sorumlulukların gereğinin yerine getirilmesine karşı çıkmak hangi disiplinsizliktir?",
+    "options": [
+      "Emre itaatsizlik",
+      "Disiplin cezasının yerine getirilmesine karşı gelmek",
+      "Sorumluluktan kaçmak",
+      "Hoşnutsuzluk yaratmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Meşru savunmaya ilişkin şartlar saklı kalmak kaydıyla askerî mahâl içerisinde fiilen birisine vurmak hangi disiplinsizliktir?",
+    "options": [
+      "Saygısız davranmak",
+      "Hoşnutsuzluk yaratmak",
+      "Kavga etmek",
+      "Tahrik"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî bilgi, belge, konum bilgisi içeren görsel ve işitsel materyalleri Milli Savunma Bakanlığınca yetki verilen durumlar hariç sosyal medya gibi araçlarla yayınlamak hangi disiplinsizliktir?",
+    "options": [
+      "Hizmete engel davranışlarda bulunmak",
+      "Gizli bilgileri açıklamak",
+      "Ketum davranmamak",
+      "Askerî kimliğini, görev veya faaliyetlerini izinsiz açıklamak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Nafaka, trafik kazası, doğal afet, sağlık giderleri gibi zorunlu hâller hariç aşırı derecede borçlanmaya düşkün olmak ve borçlarını ödememeyi alışkanlık hâline getirmek hangi disiplinsizliktir?",
+    "options": [
+      "Aşırı borçlanmak ve borçlarını ödeyememek",
+      "Ahlaki zayıflık",
+      "Hediye istemek veya borç almak",
+      "Disiplinsizliği alışkanlık hâline getirmek"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Görevine, sosyal ve aile yaşantısına zarar verecek derecede menfaatine, içkiye, kumara düşkün olmak ya da TSK’nin itibarını sarsacak yüz kızartıcı fiillerde bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Ahlaki zayıflık",
+      "Hizmete engel davranışlarda bulunmak",
+      "Sarhoşluk",
+      "Uygunsuz davranışlarda bulunmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Devletin ve Türk Silahlı Kuvvetlerinin itibarına zarar verecek nitelikte tutum ve davranışlarda veya ağır suç veya disiplinsizlik teşkil eden fiillerde bulunmak hangi disiplinsizliktir?",
+    "options": [
+      "Uygunsuz davranışlarda bulunmak",
+      "Ahlaki zayıflık",
+      "Ketum davranmamak",
+      "Hizmete engel davranışlarda bulunmak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Yetkisi olmadığı hâlde devletin güvenliği ile iç ve dış siyasi yararlarına ilişkin elde ettiği gizli bilgileri yetkisiz kişi ve kuruluşlara vermek hangi disiplinsizliktir?",
+    "options": [
+      "Ketum davranmamak",
+      "Gizli bilgileri açıklamak",
+      "Askerî kimliğini izinsiz açıklamak",
+      "Hizmete engel davranışlarda bulunmak"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Siyasi partilere girmek, ideolojik veya siyasi faaliyetlere karışmak hangi disiplinsizliktir?",
+    "options": [
+      "İzinsiz üyelik",
+      "Hizmetteyken siyasi içerikli konuşmak",
+      "İdeolojik veya siyasi amaçlı faaliyetlere karışmak",
+      "Yasaklanmış faaliyetlere katılmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Geçerli bir mazereti olmaksızın kesintisiz olarak ne kadar süreden fazla izin süresini geçirmek veya firar hâlinde bulunmak ayırma cezasını gerektirir?",
+    "options": [
+      "Otuz günden fazla",
+      "Altı aydan fazla",
+      "İki yıldan fazla",
+      "Bir yıldan fazla"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disiplini bozucu tavır ve davranışlarda bulunmayı alışkanlık hâline getirmek veya aldığı disiplin cezalarına rağmen ıslah olmamak hangi disiplinsizliktir?",
+    "options": [
+      "Hizmete engel davranışlarda bulunmak",
+      "Ahlaki zayıflık",
+      "Disiplinsizliği alışkanlık hâline getirmek",
+      "Hoşnutsuzluk yaratmak"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "İffetsizliği anlaşılmış bir kimse ile bilerek evlenmek veya karı koca gibi nikâhsız olarak devamlı surette yaşamakta ısrar etmek hangi cezayı gerektirir?",
+    "options": [
+      "Oda hapsi",
+      "Silahlı Kuvvetlerden ayırma",
+      "Hizmet yerini terk etmeme",
+      "Aylıktan kesme"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Terör örgütleriyle eylem birliği içerisinde olmak, bu örgütlere yardım etmek veya propagandasını yapmak hangi cezayı gerektirir?",
+    "options": [
+      "Silahlı Kuvvetlerden ayırma",
+      "Aylıktan kesme",
+      "Oda hapsi",
+      "Hizmet yerini terk etmeme"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "I. Sarhoşluk\nII. Kavga etmek\nIII. Temaruz\nIV. Yalan söylemek\n\nYukarıdakilerden hangileri hizmet yerini terk etmeme cezasını gerektiren disiplinsizliklerdendir?",
+    "options": [
+      "I ve II",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "I. Kınama – Küfürlü konuşmak\nII. Hizmete kısmi süreli devam – Temaruz\nIII. Aylıktan kesme – Yalan söylemek\nIV. Uyarma – Tahrik\n\nYukarıdaki ceza–disiplinsizlik eşleştirmelerinden hangileri doğrudur?",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplinsizliği alışkanlık hâline getirme sayılan durumlardan birisi hangisidir?",
+    "options": [
+      "Son beş yıl içinde yirmi beş disiplin cezası puanı almak",
+      "Son üç yıl içinde otuz beş disiplin cezası puanı almak",
+      "Son bir yıl içinde on iki disiplin cezası puanı almak",
+      "En son alınan disiplin cezasının kesinleştiği tarihten geriye doğru son bir yıl içinde on sekiz disiplin cezası puanı almak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Son bir yıl içinde alışkanlık hâlinin oluşması için en az iki farklı disiplin amirinden toplam kaç defa ceza alınması gerekir?",
+    "options": [
+      "Yirmi beş",
+      "On iki",
+      "Altı",
+      "On sekiz"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Son beş yıl içinde alışkanlık hâlinin oluşması için ceza puanı kaç olmalıdır?",
+    "options": [
+      "Otuz beş",
+      "Yirmi beş",
+      "On sekiz",
+      "Elli"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Son beş yıl içinde alışkanlık hâlinin oluşması için en az iki farklı disiplin amirinden toplam kaç defa ceza alınması gerekir?",
+    "options": [
+      "On iki",
+      "On sekiz",
+      "Yirmi beş",
+      "Otuz beş"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Puana bağlı ayırma cezası hangi personel hakkında verilebilir?",
+    "options": [
+      "Tüm uzman erbaşlar",
+      "Yalnızca erbaş ve erler",
+      "Sözleşmeli subay ve astsubaylar hariç subaylar ve astsubaylar",
+      "Yalnızca sözleşmeli subaylar"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Ceza puanlarının hesaplanması hangi çizelgeye göre yapılır?",
+    "options": [
+      "Kanunun 11. maddesine",
+      "Ekli (2) sayılı çizelgeye",
+      "Ekli (1) sayılı çizelgeye",
+      "Yönetmeliğe"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Puana bağlı ayırma cezası istemiyle gelen dosyalarda cezaların usulüne uygun verilmediğine veya ceza tayininde objektiflikten uzaklaşıldığına kanaat getirilirse yüksek disiplin kurulu ne yapar?",
+    "options": [
+      "Dosyayı doğrudan reddeder",
+      "Disiplin amirini cezalandırır",
+      "Personeli uyarır",
+      "Cezaların tamamını veya bir kısmını kaldırır ya da görev yerinin değiştirilmesine ve bir yıllık deneme süresi sonunda yeniden incelenmesine karar verir"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Askerî öğrencilere verilebilecek disiplin cezaları ağırlık derecesine göre aşağıdakilerden hangisinde doğru verilmiştir?",
+    "options": [
+      "Kınama, izinsizlik",
+      "Uyarma, kınama",
+      "İzinsizlik, kınama",
+      "Kınama, hizmetten men"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerî öğrencilerde kınama cezası nedir?",
+    "options": [
+      "Öğrencinin hafta sonu tatilinden yararlandırılmaması",
+      "Öğrencinin ek derse tabi tutulması",
+      "Öğrencinin okuldan uzaklaştırılması",
+      "Öğrencinin disiplinsizlik teşkil eden davranışlarda bulunduğunun somut olarak tespit edilmesi ve yazı ile bildirilmesi"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Askerî öğrenciler için izinsizlik cezası nedir?",
+    "options": [
+      "Öğrencinin günlük hizmetten uzaklaştırılması",
+      "Öğrencinin aylığından kesinti yapılması",
+      "Öğrencinin hafta sonu tatilinden faydalandırılmaması",
+      "Öğrencinin yazı ile uyarılması"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Askerî öğrencilere öğrenci disiplin kurulları tarafından verilecek izinsizlik cezası ne kadardır?",
+    "options": [
+      "Üç hafta sonundan az olmamak üzere altı hafta sonuna kadar",
+      "Bir hafta sonundan az olmamak üzere dört hafta sonuna kadar",
+      "İki hafta sonundan az olmamak üzere beş hafta sonuna kadar",
+      "Altı hafta sonundan az olmamak üzere on hafta sonuna kadar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Askerî öğrencilere kınama cezasını kim verir?",
+    "options": [
+      "Yalnızca öğrenci disiplin kurulları",
+      "Disiplin amirleri, çizelgeye göre",
+      "Yalnızca okul komutanı",
+      "Yalnızca yüksek disiplin kurulları"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerî öğrencilerin disiplinsizlik teşkil edebilecek fiilleri ve bu fiillere verilebilecek cezaların türleri ve miktarı nasıl belirlenir?",
+    "options": [
+      "Kanunla",
+      "Talimatnameyle",
+      "Genelkurmay Başkanlığı genelgesiyle",
+      "Yönetmelikle"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi askerî öğrenciler hakkında yönetmelikle belirlenir?",
+    "options": [
+      "Zamanaşımı süreleri",
+      "Öğrenci disiplin kurullarının kurulması ve kurul kararlarına itiraz",
+      "Savunma süreleri",
+      "Silahlı Kuvvetlerden ayırma cezası verilmesi"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Askerî öğrenciler hakkında özel kanunlarındaki hükümler ne durumdadır?",
+    "options": [
+      "Yalnızca disiplin kurullarında uygulanır",
+      "Bu Kanuna aykırı olsa dahi uygulanır",
+      "Bu Kanuna aykırı olmamak şartıyla saklıdır",
+      "Tamamen yürürlükten kalkmıştır"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Erbaş ve erlere verilebilecek disiplin cezaları ağırlık derecesine göre aşağıdakilerden hangisinde doğru sıralanmıştır?",
+    "options": [
+      "İzinsizlik, ilave hizmet yükleme, oda hapsi, hizmetten men",
+      "İlave hizmet yükleme, izinsizlik, oda hapsi, hizmetten men",
+      "İzinsizlik, ilave hizmet yükleme, hizmetten men, oda hapsi",
+      "Uyarma, kınama, izinsizlik, oda hapsi"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Erbaş ve erlere verilen cezalardan hangisini hem disiplin amirleri hem disiplin kurulları verebilir?",
+    "options": [
+      "İzinsizlik",
+      "Hizmetten men",
+      "İlave hizmet yükleme",
+      "Oda hapsi"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "İzinsizlik, ilave hizmet yükleme ve oda hapsi cezalarını kim verir?",
+    "options": [
+      "Üst disiplin amirleri",
+      "Yalnızca disiplin kurulları",
+      "Yüksek disiplin kurulları",
+      "Disiplin amirleri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Erbaş ve er için izinsizlik cezası nedir?",
+    "options": [
+      "Hafta sonu tatilinden faydalandırılmamasıdır",
+      "Aylık gelirinden kesinti yapılmasıdır",
+      "Günlük hizmetten uzaklaştırılmasıdır",
+      "Hapis odasında tutulmasıdır"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "İlave hizmet yükleme cezasında erbaş ve er günde en fazla kaç saat görevlendirilebilir?",
+    "options": [
+      "On iki saat",
+      "Üç saat",
+      "Sekiz saat",
+      "Altı saat"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "İlave hizmet yükleme cezası, erbaş ve erin hangi zamanlarda görevlendirilmesini kapsar?",
+    "options": [
+      "Mesai içinde, mesai sonrasında veya hafta sonu tatil günlerinde, aralıklı veya sürekli olarak",
+      "Yalnızca mesai içinde",
+      "Yalnızca mesai sonrasında",
+      "Yalnızca hafta sonu tatil günlerinde"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Oda hapsi cezası alan erbaş ve erler, cezanın yerine getirilmesi sırasında gerektiğinde ne yapabilir?",
+    "options": [
+      "Nöbet tutamaz ve ziyaretçi kabul edemez",
+      "Hiçbir hizmet yapamaz",
+      "Askerî hizmetlerde kullanılabilir",
+      "Emir verebilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Seferberlik ve savaş zamanında hizmetten men cezası ile cezalandırılmayı gerektiren disiplinsizliklerde disiplin kurulları oda hapsini kaç gün verebilir?",
+    "options": [
+      "Beş günden on beş güne kadar",
+      "On beş günden kırk güne kadar",
+      "Bir günden on güne kadar",
+      "On günden otuz güne kadar"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Barış zamanında Türk karasuları dışındaki gemilerde görev yapan erbaş ve erlere oda hapsini kim verir?",
+    "options": [
+      "Gemi komutanı yalnızca",
+      "Disiplin amirleri",
+      "Disiplin kurulları",
+      "Yüksek disiplin kurulları"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Hizmetten men cezası nedir?",
+    "options": [
+      "Bozulan disiplinin yeniden tesis edilmesi amacıyla erbaş ve erin günlük hizmetten uzaklaştırılmasıdır",
+      "Erbaş ve erin hapis odasında tutulmasıdır",
+      "Erbaş ve erin ilave nöbetle görevlendirilmesidir",
+      "Erbaş ve erin hafta sonu tatilinden faydalandırılmamasıdır"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Disiplin kurulları hizmetten men cezasını kaç gün verebilir?",
+    "options": [
+      "Otuz günden az olmamak üzere altmış güne kadar",
+      "Yedi günden az olmamak üzere on beş güne kadar",
+      "On günden az olmamak üzere yirmi güne kadar",
+      "On beş günden az olmamak üzere otuz güne kadar"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disiplin amirleri hizmetten men cezasını hangi disiplinsizlik hâllerinde verebilir?",
+    "options": [
+      "Yalnızca Silahlı Kuvvetlerden ayırma cezasını gerektiren hâllerde",
+      "Tüm disiplinsizlik hâllerinde sınırsız olarak",
+      "Dördüncü bölümde yer alan aylıktan kesme ile hizmet yerini terk etmeme cezalarını gerektiren hâllerde, çizelgeye göre",
+      "Yalnızca uyarma cezasını gerektiren hâllerde"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Hizmetten men cezası alan erbaş ve erler ceza süresince hangi faaliyetlere katılmaz?",
+    "options": [
+      "İhtiyaç duyulan askerî hizmetlere",
+      "Mesai çizelgesindeki eğitim faaliyetlerine",
+      "Nöbet hizmetlerine",
+      "Müşterek idari vazifelere"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "İzinsizlik ve ilave hizmet yükleme cezaları hangi disiplinsizlik hâllerinde verilir?",
+    "options": [
+      "Yalnızca hizmet yerini terk etmeme gerektiren hâllerde",
+      "Yalnızca ayırma gerektiren hâllerde",
+      "Uyarma, kınama veya hizmete kısmi süreli devam cezası gerektiren hâller ile bunlara benzer eylemlerde",
+      "Yalnızca aylıktan kesme gerektiren hâllerde"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplin amirleri, hangi durumda erbaş ve ere disiplin cezası vermeyebilir?",
+    "options": [
+      "Olumlu hizmet safahatını dikkate alarak",
+      "Yalnızca zamanaşımı dolduğunda",
+      "Yalnızca af ilan edildiğinde",
+      "Hiçbir durumda"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Hizmetten men cezası veya savaşta oda hapsi gerektiren disiplinsizliklerde, erbaş ve erin olumlu hizmet ve disiplin safahatı göz önüne alınarak ne yapılabilir?",
+    "options": [
+      "Kurula sevk zorunludur",
+      "Disiplin amirince izinsizlik veya ilave hizmet yükleme cezalarından biri verilebilir ve kurula sevk edilmez",
+      "Ceza hiçbir şekilde hafifletilemez",
+      "Yalnızca uyarma verilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Barış zamanında Türk karasuları dışındaki gemilerde disiplinsizlik yapan erbaş ve ere verilen oda hapsinin karasuları dışında yerine getirilemeyen kısmı nasıl yerine getirilir?",
+    "options": [
+      "İzinsizlik olarak",
+      "Ceza düşer",
+      "Hizmetten men olarak",
+      "İlave hizmet yükleme cezası olarak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. İzinsizlik cezası disiplin amirlerince verilir.\nII. İlave hizmet yükleme cezasında günde en fazla sekiz saat görevlendirme yapılır.\nIII. Hizmetten men cezası disiplin amirleri veya kurulları tarafından verilebilir.\nIV. Oda hapsi alan erbaş ve er emir verebilir.\n\nYukarıdakilerden hangileri doğrudur?",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 1
+  },
+    {
     "q": "6413 sayılı Kanunun amacı aşağıdakilerden hangisidir?",
     "options": [
       "Askerî personelin özlük haklarına ilişkin usul ve esasları belirlemek",
