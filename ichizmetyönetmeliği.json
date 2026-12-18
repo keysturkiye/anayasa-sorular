@@ -1,4 +1,534 @@
 [
+{
+    "q": "6413 sayılı Kanunun amacı aşağıdakilerden hangisidir?",
+    "options": [
+      "Askerî personelin özlük haklarına ilişkin usul ve esasları belirlemek",
+      "Türk Silahlı Kuvvetlerinde etkin bir disiplin sisteminin tesisi, muhafazası ve idamesine ilişkin usul ve esasları belirlemek",
+      "Askerî suçların yargılanmasına ilişkin usul ve esasları belirlemek",
+      "Askerî personelin sicil ve terfi işlemlerine ilişkin usul ve esasları belirlemek"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Aşağıdakilerden hangisi 6413 sayılı Kanunun kapsamına girmez?",
+    "options": [
+      "Subaylar",
+      "Uzman erbaşlar",
+      "Askerî hâkimler",
+      "Askerî öğrenciler"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "I. Astsubaylar\nII. Sözleşmeli erbaş ve erler\nIII. Askerî hâkimler\nIV. Askerî öğrenciler\n\nYukarıdakilerden hangileri Kanunun kapsamındadır?",
+    "options": [
+      "I ve II",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kanuna göre “amir” kimdir?",
+    "options": [
+      "Kadro ve kuruluş yönünden bağlı olunan kimse ile amir olarak yetkilendirilmiş diğer kişiler",
+      "Yalnızca birlik komutanı",
+      "Yalnızca disiplin cezası verme yetkisi olan kişi",
+      "Yalnızca rütbece büyük olan kişi"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Kanuna göre disiplin cezası vermeye yetkili kılınmış ilk amire ne ad verilir?",
+    "options": [
+      "Üst disiplin amiri",
+      "Disiplin kurulu başkanı",
+      "Disiplin subayı",
+      "Disiplin amiri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disiplinsizlik nedir?",
+    "options": [
+      "Bu Kanuna göre disiplin cezası ile cezalandırılan fiil ve hâller",
+      "Yalnızca emre aykırı davranış",
+      "Askerî Ceza Kanununa göre cezalandırılan fiil ve hâller",
+      "Amirin hoşuna gitmeyen her türlü davranış"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Disiplin soruşturması nedir?",
+    "options": [
+      "Disiplin cezasının yerine getirilmesine ilişkin işlemler",
+      "Savcılık tarafından yürütülen hazırlık soruşturması",
+      "Disiplinsizlik yapan personel hakkında karar vermek amacıyla disiplin amirlerince yapılan veya yaptırılan araştırma ve inceleme",
+      "Disiplin kuruluna sevk edilen personel hakkında yapılan tüm faaliyetler"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplin cezasının belirlenmesi dâhil, disiplin kuruluna sevk edilen personel hakkında yapılan tüm faaliyetlere ne ad verilir?",
+    "options": [
+      "Disiplin takibi",
+      "Tahkikat",
+      "Disiplin incelemesi",
+      "Disiplin soruşturması"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Üst disiplin amirleri, kimlerdir?",
+    "options": [
+      "Yalnızca disiplin amirinin doğrudan bağlı olduğu bir üst amir",
+      "Cezalandırılacak personelden yalnızca rütbece büyük olan tüm subaylar",
+      "Yalnızca garnizon komutanı ve üstü komutanlar",
+      "Disiplin amirinin kadro ve kuruluş yönünden bağlı bulunduğu ve cezalandırılacak personelden makam, rütbe veya kıdemce büyük yetkili sıralı tüm amirler"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "“Disiplin amirleri” kavramı aşağıdakilerden hangisini ifade eder?",
+    "options": [
+      "Disiplin amiri ile disiplin kurullarını",
+      "Yalnızca disiplin amirini",
+      "Yalnızca üst disiplin amirlerini",
+      "Disiplin amiri ile üst disiplin amirlerini"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Kanunda tanımlanmamış kavram ve terimler için hangi kanundaki tanımlar esas alınır?",
+    "options": [
+      "353 sayılı Askerî Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu",
+      "1111 sayılı Askerlik Kanunu",
+      "211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu",
+      "926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplin cezası nedir?",
+    "options": [
+      "Amirin sözlü veya yazılı ikazları",
+      "Disiplinsizlik nedeniyle yetkili kişi veya kurullarca verilen ve Kanunda gösterilmiş olan yaptırımlar",
+      "Askerî mahkemelerce verilen tüm yaptırımlar",
+      "Mahkemece verilen hapis ve para cezaları"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplinsizlik, Kanunda ayrıca hüküm bulunmayan hâllerde nasıl işlenebilir?",
+    "options": [
+      "Kasten veya taksirle",
+      "Yalnızca bilerek ve isteyerek",
+      "Yalnızca taksirle",
+      "Yalnızca kasten"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aynı fiil nedeniyle Kanunda yazılı disiplin cezalarından kaç tanesi verilebilir?",
+    "options": [
+      "Sayı sınırı yoktur",
+      "Üç tanesi birlikte verilebilir",
+      "Bir tanesinden fazlası verilemez",
+      "İki tanesi birlikte verilebilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Bir fiilin birden fazla disiplinsizlik teşkil etmesi hâlinde hangi ceza verilir?",
+    "options": [
+      "Ağır olan disiplin cezası",
+      "Her biri için ayrı ayrı ceza",
+      "Hafif olan disiplin cezası",
+      "Ortalama bir ceza"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Bir fiilin diğer kanunlar kapsamında idari yaptırıma bağlanmış olması, aynı fiile bu Kanun kapsamında disiplin cezası verilmesi bakımından ne sonuç doğurur?",
+    "options": [
+      "Yalnızca hafif ceza verilmesine imkân tanır",
+      "Disiplin cezası verilmesine engel teşkil etmez",
+      "Disiplin cezası verilmesini engeller",
+      "Cezanın yarı oranında verilmesini gerektirir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "İlave hizmet ve görev yükümlülüğü sonucunu doğuran disiplin cezaları kapsamında hangi görevler verilemez?",
+    "options": [
+      "Nöbet görevleri",
+      "Statüsüne uygun askerî hizmetler",
+      "Mesai dışındaki görevler",
+      "Kamu veya hizmet yararına olmayan keyfî görevler"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Bir fiilden dolayı yapılan adli soruşturma veya kovuşturmanın, aynı fiilden dolayı disiplin soruşturması yapılmasıyla ilişkisi nedir?",
+    "options": [
+      "Adli süreç sonuçlanıncaya kadar disiplin soruşturması yapılamaz",
+      "Adli süreç bitmeden disiplin cezası verilemez",
+      "Adli soruşturma veya kovuşturma, aynı fiilden dolayı disiplin soruşturması yapılmasını ve ceza verilmesini engellemez",
+      "Adli süreçte beraat edilmişse disiplin cezası verilemez"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Bir fiilden dolayı adli soruşturma veya kovuşturma yapılıyor olması, o fiil nedeniyle verilen disiplin cezasının yerine getirilmesi bakımından ne sonuç doğurur?",
+    "options": [
+      "Disiplin cezasının yerine getirilmesini engellemez",
+      "Cezanın yerine getirilmesini durdurur",
+      "Cezanın yarısının uygulanmasını gerektirir",
+      "Cezanın ertelenmesini zorunlu kılar"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Disiplin cezası vermeye yetkili kişi ve kurullar, takdir haklarını nasıl kullanır?",
+    "options": [
+      "Amirin görüşü doğrultusunda",
+      "Ölçülü, adaletli ve hakkaniyetli bir şekilde",
+      "Hizmetin gereklerine uygun şekilde",
+      "Yalnızca hukuka uygun şekilde"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin cezası uygulanmasına ilişkin takdir hakkı nasıl kullanılır?",
+    "options": [
+      "Gerekçe gösterilmeksizin",
+      "Gerekçe yalnızca istenirse",
+      "Sözlü bir gerekçeyle",
+      "Mutlaka gerekçeli olarak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Takdir hakkı kullanılırken göz önüne alınacak hususlardan biri aşağıdakilerden hangisi değildir?",
+    "options": [
+      "Disiplinsizlik yapan personelin samimi ikrarı ve gösterdiği pişmanlık",
+      "Disiplinsizlik yapan personelin daha önceki disiplin durumu",
+      "Disiplinsizliğin işleniş biçimi",
+      "Disiplinsizlik yapan personelin ailevi durumu"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "I. Disiplinsizliğin işlendiği zaman ve yer\nII. Meydana gelen zarar veya tehlikenin ağırlığı\nIII. Personelin kast veya taksire dayalı kusurunun ağırlığı\nIV. Personelin sahip olduğu rütbe\n\nYukarıdakilerden hangileri takdir hakkı kullanılırken göz önüne alınacak hususlardandır?",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplinsizliğin askerî hizmete olumsuz etkisinin ağırlığı için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Takdir hakkı kullanılırken göz önüne alınır",
+      "Yalnızca disiplin kurulunca değerlendirilir",
+      "Dikkate alınması yasaktır",
+      "Cezanın verilmesine engel olur"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Takdir hakkının kaldırılması sonucunu doğuran bir karar ya da uygulamayı hangi makamlar yapabilir?",
+    "options": [
+      "Yalnızca bakanlık makamları yapabilir",
+      "İtiraz üzerine yetkili makamlarca verilen kararlar hariç hiçbir idari makam yapamaz",
+      "Genelkurmay Başkanlığı yapabilir",
+      "Yalnızca üst disiplin amirleri yapabilir"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Maiyetinden birinin disiplinsizlik teşkil edebilecek fiilini öğrenen ve araştırılması gerektiğine kanaat getiren disiplin amiri ne yapar?",
+    "options": [
+      "Doğrudan disiplin kuruluna sevk eder",
+      "Üst disiplin amirinden talimat bekler",
+      "Yazılı olarak görevlendireceği soruşturmacılar vasıtasıyla ya da şahsen disiplin soruşturması yapar",
+      "Yalnızca askerî savcılığa bildirir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplin soruşturmacısı olarak kaç kişi görevlendirilebilir?",
+    "options": [
+      "Yalnızca en az beş kişilik heyet",
+      "Yalnızca iki kişilik heyet",
+      "Yalnızca tek kişi",
+      "Tek kişi veya en az üç kişiden oluşan heyet"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Milli Savunma Bakanınca gerek görülmesi hâlinde disiplin soruşturmasını kim yürütebilir?",
+    "options": [
+      "Askerî Yüksek İdare Mahkemesi",
+      "Kuvvet komutanlıkları",
+      "Bakanlık Teftiş Kurulu Başkanlığı",
+      "Genelkurmay Başkanlığı"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Soruşturma heyetinde heyet başkanı hariç gerek görülürse hangi üyeler görevlendirilebilir?",
+    "options": [
+      "Hakkında soruşturma yapılacak kişiden rütbe veya kıdemce daha aşağıda olan üyeler",
+      "Yalnızca daha yüksek rütbeli üyeler",
+      "Yalnızca sivil memurlar",
+      "Yalnızca aynı rütbedeki üyeler"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Aşağıdakilerden hangisi disiplin soruşturmacılarının ve heyetinin yetkileri arasında sayılmamıştır?",
+    "options": [
+      "Bilirkişi görevlendirmek",
+      "Disiplin cezasını doğrudan vermek",
+      "Savunma almak",
+      "Tanık dinlemek"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin soruşturmacıları ve heyeti, yetkilerini kimin adına kullanır?",
+    "options": [
+      "Kendi adlarına",
+      "Disiplin kurulu adına",
+      "Kendilerini görevlendiren disiplin amiri adına",
+      "Bakanlık adına"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplinsizliği tespit edilen personele disiplin cezasını kim verir?",
+    "options": [
+      "Yalnızca disiplin kurulu",
+      "Disiplin amiri",
+      "Disiplin soruşturmacısı",
+      "Askerî savcı"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Kanunda belirlenmiş disiplinsizliklere nitelik ve ağırlıkları itibarıyla benzer eylemlerde bulunanlara, eylemleri adli veya askerî suç teşkil etse dahi hangi ceza verilebilir?",
+    "options": [
+      "Yalnızca uyarma cezası",
+      "Yalnızca ağır cezalar",
+      "Disiplin cezası verilemez",
+      "Aynı neviden disiplin cezaları"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisi disiplin amiri olabilmek için aranan şartlardan biri değildir?",
+    "options": [
+      "Cezalandırılacak personelle aynı birlikte görev yapmak",
+      "Subay, astsubay ve uzman erbaş için sicil verme yetkisinin bulunması",
+      "Amir konumunda olmak",
+      "Cezalandırılacak personelden rütbe veya kıdemce büyük olmak"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "I. Amir konumunda olmak\nII. Cezalandırılacak personelden rütbe veya kıdemce büyük olmak\nIII. Subay, astsubay ve uzman erbaşlar bakımından sicil verme yetkisine sahip olmak\n\nYukarıdakilerden hangileri disiplin amiri olabilmek için gerekli şartlardandır?",
+    "options": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disiplin amirlerinin verebileceği cezalar nerede gösterilmiştir?",
+    "options": [
+      "Yönetmelikte",
+      "Ekli (2) sayılı çizelgede",
+      "Kanunun 11. maddesinde",
+      "Ekli (1) sayılı çizelgede"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Daha üst rütbeli bir kadroya vekâleten atanan veya görevlendirilenler hangi yetkileri kullanır?",
+    "options": [
+      "Yalnızca uyarma ve kınama yetkilerini",
+      "Vekâlet ettikleri kadroda gösterilen rütbenin sahip olduğu disiplin cezasına ilişkin yetkileri",
+      "Yalnızca kendi rütbelerinin yetkilerini",
+      "Hiçbir disiplin yetkisini"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin cezasının tebliğinden önce disiplinsizlik yapan personelin disiplin amiri değişmişse ceza verme yetki ve sorumluluğu kime geçer?",
+    "options": [
+      "Yeni disiplin amirine",
+      "Üst disiplin amirine geçer",
+      "Eski disiplin amirinde kalır",
+      "Disiplin kuruluna geçer"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Disiplin cezası verme yetkisi bulunmayan amirler, kendilerine bağlı personelin disiplinsizlikleri hakkında ne yapabilir?",
+    "options": [
+      "Yalnızca sözlü ikazda bulunabilir",
+      "Kurula sevk edebilir",
+      "Disiplin amirine başvurabilir",
+      "Doğrudan ceza verebilir"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Amir değişikliğini meydana getiren, bir aydan fazla süreli kurs ile bir aydan fazla üç aydan az süreli geçici görevlendirmelerde disiplin amiri olabilmek için hangi şart aranmaz?",
+    "options": [
+      "Rütbe veya kıdemce büyük olunması",
+      "Amir konumunda olunması",
+      "Sicil verme yetkisinin bulunması",
+      "Subay, astsubay veya uzman erbaş statüsünde olunması"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Milli Savunma Bakanlığı Özel Kalem Müdürü ile Basın ve Halkla İlişkiler Müşaviri, disiplin amirliği bakımından hangi rütbedekiler gibi kabul edilir?",
+    "options": [
+      "Yarbaylar gibi",
+      "Albaylar gibi",
+      "Generaller gibi",
+      "Binbaşılar gibi"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Milli Savunma Bakanlığı şube müdürleri, disiplin amirliği bakımından hangi rütbedekiler gibi kabul edilir?",
+    "options": [
+      "Albaylar gibi",
+      "Binbaşılar gibi",
+      "Tuğgeneraller gibi",
+      "Yarbaylar gibi"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Aşağıdakilerden hangisinde disiplin soruşturması yapma ve ceza verme yetkisi üst disiplin amirleri tarafından da kullanılabilir?",
+    "options": [
+      "Disiplinsizliğe bizzat şahit olunması",
+      "Personelin kendi isteği",
+      "Disiplin amirinin izinli olması",
+      "Disiplinsizliğin hafif nitelikte olması"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Disiplinsizlik, daha ağır bir disiplin cezası verilmesi amacıyla üst disiplin amirine iletilmişse ne olur?",
+    "options": [
+      "Dosya doğrudan kurula gönderilir",
+      "Üst disiplin amiri de soruşturma yapabilir ve ceza verebilir",
+      "Üst disiplin amiri yalnızca görüş bildirir",
+      "Üst disiplin amiri hiçbir işlem yapamaz"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplinsizlik resmî saygınlığına ve makamına karşı işlenmişse üst disiplin amirleri için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Yalnızca bilgi alabilir",
+      "Yalnızca soruşturmacı görevlendirebilir",
+      "Soruşturma yapma ve ceza verme yetkisini kullanabilir",
+      "Yetkisini kullanamaz"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Disiplinsizlik, emri altındaki çeşitli kıta, karargâh ve kurumlara bağlı birden fazla kişi tarafından işlenmişse hangi amir de yetkisini kullanabilir?",
+    "options": [
+      "Yalnızca askerî savcı",
+      "Yalnızca garnizon komutanı",
+      "Yalnızca disiplin subayı",
+      "Üst disiplin amiri"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Bu Kanuna göre cezalandırılması zorunlu olan bir disiplinsizlik, bilinmesine rağmen kendinden önceki disiplin amirleri tarafından cezasız bırakılmışsa ne olur?",
+    "options": [
+      "Üst disiplin amiri ceza verme yetkisini kullanabilir",
+      "Doğrudan düşer",
+      "Zamanaşımına uğrar",
+      "Yalnızca uyarma cezası verilir"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "I. Disiplinsizliğe bizzat şahit olması\nII. Disiplinsizliğin resmî saygınlığına ve makamına karşı işlenmesi\nIII. Disiplinsizliğin birden fazla kıta, karargâh ve kurumlara bağlı kişilerce işlenmesi\nIV. Personelin rütbesinin daha yüksek olması\n\nYukarıdakilerden hangilerinde üst disiplin amirleri de ceza verme yetkisini kullanabilir?",
+    "options": [
+      "I ve II",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Üst disiplin amirlerince yetkilerin kullanılmaması durumunda disiplin cezası verme görev ve yetkisini kim kullanır?",
+    "options": [
+      "Askerî savcı",
+      "Soruşturmacı",
+      "Disiplin amiri",
+      "Disiplin kurulu"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Amirlerin maiyetine hatalarını göstermesi, maiyetini eleştirmesi, sözlü veya yazılı ikazı hakkında aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Uyarma cezası sayılır",
+      "Disiplin cezası sayılmaz",
+      "Kınama cezası sayılır",
+      "Yalnızca yazılı olanlar ceza sayılır"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Disiplin amirleri, disiplin yönünden eğitilmeye ve ıslah edilmeye katkı sağlamak amacıyla maiyetine ne verebilir?",
+    "options": [
+      "İlave görev ve sorumluluklar",
+      "Hizmetten men",
+      "Aylıktan kesme",
+      "Oda hapsi"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "İlave görev ve sorumluluklar verilirken hangi ölçüt gözetilir?",
+    "options": [
+      "Yalnızca personelin isteğine uygun olmak",
+      "Yalnızca fiilin ağırlığına uygun olmak",
+      "Yalnızca amirin takdirine uygun olmak",
+      "Fiilin niteliğine, personelin statüsüne, rütbesine ve makamına uygun ve ölçülü olmak"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Disiplin amirlerince ıslah amacıyla verilen ilave görev ve sorumluluklar için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "İsteğe bağlıdır",
+      "Disiplin cezası olarak kabul edilir",
+      "Yalnızca öneri niteliğindedir",
+      "Hizmete yönelik emir olarak kabul edilir"
+    ],
+    "answer": 3
+     },
  {
    "q":"Türk Silahlı Kuvvetlerinde yurt ve milletin saadet ve selâmeti ile Cumhuriyetin korunması neye bağlıdır? (Madde 1)",
    "options":[
